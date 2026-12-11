@@ -201,8 +201,12 @@
       "mapa_iframe": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3440.42598122802!2d-107.91730132065429!3d30.424024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86dcad5d0abd7c83%3A0xb2450f70456284!2zTm90YXLDrWEgUMO6YmxpY2EgTsO6bWVybyAx!5e0!3m2!1ses!2smx!4v1796965286511!5m2!1ses!2smx",
       "url_como_llegar": "https://maps.app.goo.gl/pp5rDaWgiGHq8TeD7",
       "mapa_titulo": "Mapa de ubicación de la Notaría Pública No. 1 en Nuevo Casas Grandes",
-      "foto_fachada": null,
-      "foto_fachada_nota": "Opcional: foto de la fachada (horizontal, de día, con el número 1601-C visible). Si se agrega, va en fotos/fachada.webp y se llena este campo como notario.foto.",
+      "foto_fachada": {
+        "archivo": "fotos/fachada.webp",
+        "ancho": 1366,
+        "alto": 683,
+        "alt": "Fachada de la Notaría Pública No. 1 en Av. Benito Juárez 1601-C, Nuevo Casas Grandes, con el letrero «Notaría Pública Uno»"
+      },
       "zona": "Atendemos a Nuevo Casas Grandes, Casas Grandes, Janos y la región."
     },
     "contacto": {

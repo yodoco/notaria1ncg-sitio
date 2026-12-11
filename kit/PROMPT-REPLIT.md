@@ -64,7 +64,7 @@ Criterios:
 - [ ] Cada "Preguntar por WhatsApp" abre el chat con el nombre de su servicio.
 - [ ] La página tiene un solo H1 ("Notaría Pública No. 1 en Nuevo Casas Grandes") y el lema se ve igual de grande que en la referencia.
 - [ ] El Notario muestra "¿Qué hace un notario?", las 4 razones y la línea "Al frente de la notaría".
-- [ ] La foto de la recepción sale con su texto alternativo, width/height y carga diferida (loading="lazy"). Si ubicacion.foto_fachada tiene datos, se muestra arriba del mapa; si es null, no aparece.
+- [ ] La foto de la recepción sale con su texto alternativo, width/height y carga diferida (loading="lazy"). La foto de la fachada (ubicacion.foto_fachada, proporción 2:1) va arriba del mapa, en la misma columna, con 16 px de separación; si el campo es null, no aparece.
 
 ## Fase 3 · Formulario, mapa y botón flotante
 
@@ -115,8 +115,8 @@ Fase 6. Revisa todo el sitio y corrige: Lighthouse en celular con 90 o más en R
 - [ ] Lighthouse en celular con 90 o más en las cuatro categorías.
 - [ ] El aviso de privacidad está aprobado por escrito antes de publicar.
 
-## Agregar la foto de la fachada después
+## Cambiar una foto más adelante
 
-1. Pide la foto optimizada (WebP de 1260 × 840 px, sin datos de ubicación) y súbela a `public/fotos/fachada.webp`.
-2. En `kit/contenido/sitio.json`, llena `secciones.ubicacion.foto_fachada` igual que `notario.foto`: `{"archivo": "fotos/fachada.webp", "ancho": 1260, "alto": 840, "alt": "Fachada de la Notaría Pública No. 1 en Av. Benito Juárez 1601-C"}`.
-3. Pega en Replit: `Muestra ubicacion.foto_fachada arriba del mapa en el componente Ubicacion, con el mismo estilo de la foto del notario (.foto). No cambies nada más.`
+1. Pide la foto optimizada en WebP, sin datos de ubicación, y súbela a `kit/assets/fotos/` y a `public/fotos/`.
+2. En `kit/contenido/sitio.json` actualiza `archivo`, `ancho`, `alto` y `alt` de la foto (`notario.foto` o `ubicacion.foto_fachada`).
+3. Pega en Replit: `Actualiza la foto con los datos nuevos de sitio.json. No cambies nada más.`

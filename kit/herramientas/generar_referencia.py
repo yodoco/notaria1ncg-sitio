@@ -54,7 +54,7 @@ for h in N["horario"]:
             hrs.append({"@type": "OpeningHoursSpecification", "dayOfWeek": dias, "opens": ab, "closes": ci})
 LD = {
     "@context": "https://schema.org", "@type": "Notary", "name": N["nombre_largo"], "alternateName": [N["nombre"], N["nombre_google"]], "url": D["sitio"]["url"],
-    "logo": D["sitio"]["url"] + "/logo-notaria1.png", "image": [D["sitio"]["url"] + SEO["og_image"]] + ([D["sitio"]["url"] + "/" + SEC["notario"]["foto"]["archivo"]] if SEC["notario"].get("foto") else []),
+    "logo": D["sitio"]["url"] + "/logo-notaria1.png", "image": [D["sitio"]["url"] + SEO["og_image"]] + ([D["sitio"]["url"] + "/" + SEC["notario"]["foto"]["archivo"]] if SEC["notario"].get("foto") else []) + ([D["sitio"]["url"] + "/" + SEC["ubicacion"]["foto_fachada"]["archivo"]] if SEC["ubicacion"].get("foto_fachada") else []),
     "telephone": N["telefonos"]["whatsapp_e164"], "email": N["correo"],
     "address": {"@type": "PostalAddress", "streetAddress": DIR["calle"] + ", " + DIR["colonia"], "postalCode": DIR["cp"],
                 "addressLocality": DIR["ciudad"], "addressRegion": DIR["estado"], "addressCountry": DIR["pais"]},
@@ -116,6 +116,7 @@ else:
     bloque_mapa = '<div class="mapa" role="note">Aquí va el mapa de Google</div>'
 if UB.get("foto_fachada"):
     bloque_mapa = foto(UB["foto_fachada"],"foto fachada") + bloque_mapa
+bloque_mapa = f'<div class="col-mapa">{bloque_mapa}</div>'   # foto y mapa en la misma columna
 F = CT["formulario"]
 
 INDEX = head(SEO["title"], SEO["description"], D["sitio"]["url"] + "/") + f'''
