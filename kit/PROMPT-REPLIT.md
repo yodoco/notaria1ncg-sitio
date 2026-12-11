@@ -13,7 +13,7 @@ Diseño aprobado por el cliente: **C · Nocturna** con **paleta 2 · Institucion
 
 ## Cómo usarlo en Replit
 
-1. Crea un proyecto nuevo con Replit Agent y sube este zip. Pídele que lo descomprima en una carpeta `kit/`.
+1. En Replit elige **Import from GitHub** y selecciona `yodoco/notaria1ncg-sitio` (autoriza tu cuenta de GitHub si lo pide). El kit ya está en la carpeta `kit/`. Sin GitHub: crea un proyecto nuevo, sube el zip y pide que lo descomprima en `kit/`.
 2. Pega primero el **prompt de contexto** y después **una fase por mensaje**, en orden.
 3. Al terminar cada fase, revisa sus criterios antes de pasar a la siguiente. Si algo no se parece a la referencia, pide que compare contra `kit/referencia/index.html`.
 4. No le pidas que "mejore" el diseño ni los textos: ya están aprobados por el cliente.
@@ -31,7 +31,7 @@ Reglas:
 3. Alcance cerrado: página de inicio con 5 secciones (Inicio, Servicios, El Notario, Ubicación y horario, Contacto), página de aviso de privacidad y página 404. No agregues preguntas frecuentes, blog, galería ni fotos de personas. Las únicas fotos son las que indica sitio.json (notario.foto y, si existe, ubicacion.foto_fachada).
 4. Sin frameworks de interfaz (nada de React, Vue o Tailwind). HTML semántico, CSS de kit/referencia y JavaScript mínimo.
 5. Estructura pensada para crecer después a más páginas sin rehacer:
-   - src/data/sitio.json (copia de kit/contenido/sitio.json)
+   - Los textos se importan directo de kit/contenido/sitio.json, sin copiarlos: así hay una sola fuente de textos
    - src/styles/tokens.css y src/styles/sitio.css (copias de la referencia)
    - src/components/: Encabezado, Hero, Servicios, Notario, Ubicacion, Contacto, Pie y BotonWhatsApp (.astro)
    - src/layouts/Base.astro con head, metadatos y scripts
@@ -56,11 +56,11 @@ Criterios para pasar a la fase 2:
 ## Fase 2 · Contenido desde el JSON
 
 ```
-Fase 2. Conecta todos los componentes a src/data/sitio.json; ya no debe quedar texto escrito a mano en los componentes. Los servicios se generan con un map de secciones.servicios.lista; si "documentos" viene vacío, no se muestra esa línea. Cada enlace de WhatsApp se arma con telefonos.whatsapp_e164 (sin el +) y el mensaje: whatsapp.general para el botón principal y el flotante, y whatsapp.por_servicio con el nombre del servicio en minúsculas para cada servicio, codificado con encodeURIComponent. El botón Llamar usa tel: con telefonos.fijo_e164. Conserva los atributos data-evento, data-ubicacion y data-servicio de la referencia. SEO de la estructura: el único H1 de la página es secciones.hero.h1, con el estilo del renglón chico (.eye); el lema secciones.hero.lema va en un <p class="lema"> con el estilo grande, igual que en la referencia. En El Notario, el H2 es notario.titulo, las razones van en una lista <ul> (texto en negritas + explicación) bajo un H3 con notario.razones_titulo, y notario.al_frente va al final en texto chico. En Ubicación muestra ubicacion.zona debajo de la dirección.
+Fase 2. Conecta todos los componentes a kit/contenido/sitio.json (import directo); ya no debe quedar texto escrito a mano en los componentes. Los servicios se generan con un map de secciones.servicios.lista; si "documentos" viene vacío, no se muestra esa línea. Cada enlace de WhatsApp se arma con telefonos.whatsapp_e164 (sin el +) y el mensaje: whatsapp.general para el botón principal y el flotante, y whatsapp.por_servicio con el nombre del servicio en minúsculas para cada servicio, codificado con encodeURIComponent. El botón Llamar usa tel: con telefonos.fijo_e164. Conserva los atributos data-evento, data-ubicacion y data-servicio de la referencia. SEO de la estructura: el único H1 de la página es secciones.hero.h1, con el estilo del renglón chico (.eye); el lema secciones.hero.lema va en un <p class="lema"> con el estilo grande, igual que en la referencia. En El Notario, el H2 es notario.titulo, las razones van en una lista <ul> (texto en negritas + explicación) bajo un H3 con notario.razones_titulo, y notario.al_frente va al final en texto chico. En Ubicación muestra ubicacion.zona debajo de la dirección.
 ```
 
 Criterios:
-- [ ] Cambiar un texto en `sitio.json` lo cambia en el sitio.
+- [ ] Cambiar un texto en `kit/contenido/sitio.json` lo cambia en el sitio.
 - [ ] Cada "Preguntar por WhatsApp" abre el chat con el nombre de su servicio.
 - [ ] La página tiene un solo H1 ("Notaría Pública No. 1 en Nuevo Casas Grandes") y el lema se ve igual de grande que en la referencia.
 - [ ] El Notario muestra "¿Qué hace un notario?", las 4 razones y la línea "Al frente de la notaría".
@@ -118,5 +118,5 @@ Fase 6. Revisa todo el sitio y corrige: Lighthouse en celular con 90 o más en R
 ## Agregar la foto de la fachada después
 
 1. Pide la foto optimizada (WebP de 1260 × 840 px, sin datos de ubicación) y súbela a `public/fotos/fachada.webp`.
-2. En `src/data/sitio.json`, llena `secciones.ubicacion.foto_fachada` igual que `notario.foto`: `{"archivo": "fotos/fachada.webp", "ancho": 1260, "alto": 840, "alt": "Fachada de la Notaría Pública No. 1 en Av. Benito Juárez 1601-C"}`.
+2. En `kit/contenido/sitio.json`, llena `secciones.ubicacion.foto_fachada` igual que `notario.foto`: `{"archivo": "fotos/fachada.webp", "ancho": 1260, "alto": 840, "alt": "Fachada de la Notaría Pública No. 1 en Av. Benito Juárez 1601-C"}`.
 3. Pega en Replit: `Muestra ubicacion.foto_fachada arriba del mapa en el componente Ubicacion, con el mismo estilo de la foto del notario (.foto). No cambies nada más.`
