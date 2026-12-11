@@ -1,0 +1,214 @@
+{
+  "_nota": "Fuente única de los textos del sitio. No inventar textos fuera de este archivo. Lo marcado como PENDIENTE se reemplaza cuando la notaría lo entregue.",
+  "sitio": {
+    "dominio": "notaria1ncg.com",
+    "url": "https://notaria1ncg.com",
+    "idioma": "es-MX",
+    "diseno": "C · Nocturna",
+    "paleta": "2 · Institucional sobria"
+  },
+  "negocio": {
+    "nombre": "Notaría Pública No. 1",
+    "nombre_largo": "Notaría Pública No. 1 de Nuevo Casas Grandes",
+    "nombre_google": "Notaría Pública Número 1",
+    "notario": "Lic. Adrián Javier Contreras Sánchez",
+    "cargo": "Notario Público No. 1 del Distrito Judicial Galeana",
+    "residencia": "Nuevo Casas Grandes, Chihuahua",
+    "direccion": {
+      "calle": "Av. Benito Juárez 1601-C",
+      "colonia": "Col. Centro",
+      "cp": "31700",
+      "ciudad": "Nuevo Casas Grandes",
+      "estado": "Chihuahua",
+      "estado_abrev": "Chih.",
+      "pais": "MX",
+      "plus_code": "C3FM+JX Nuevo Casas Grandes, Chihuahua"
+    },
+    "telefonos": {
+      "whatsapp": "636 699 9500",
+      "whatsapp_e164": "+526366999500",
+      "fijo": "636 688 1930",
+      "fijo_e164": "+526366881930"
+    },
+    "correo": "recepcionista@notaria1ncg.com",
+    "horario": [
+      {
+        "dias": "Lunes a viernes",
+        "texto": "9:00 a 14:00 y 15:30 a 18:00",
+        "schema": [
+          [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "09:00",
+          "14:00"
+        ],
+        "schema2": [
+          [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "15:30",
+          "18:00"
+        ]
+      },
+      {
+        "dias": "Sábado y domingo",
+        "texto": "Cerrado"
+      }
+    ],
+    "areas_atendidas": [
+      "Nuevo Casas Grandes",
+      "Casas Grandes",
+      "Janos"
+    ]
+  },
+  "whatsapp": {
+    "general": "Hola, quiero agendar una cita para un trámite.",
+    "por_servicio": "Hola, quiero información sobre {servicio}."
+  },
+  "seo": {
+    "title": "Notaría Pública No. 1 de Nuevo Casas Grandes · Lic. Adrián Javier Contreras Sánchez",
+    "description": "Notaría Pública No. 1 en Nuevo Casas Grandes, Chihuahua. Compraventas, donaciones, testamentos, poderes y cartas notariales. Consulte requisitos y agende su cita por WhatsApp.",
+    "og_title": "Notaría Pública No. 1 de Nuevo Casas Grandes",
+    "og_description": "Compraventas, donaciones, testamentos, poderes y cartas notariales. Agende su cita por WhatsApp.",
+    "og_image": "/og-image.png"
+  },
+  "secciones": {
+    "menu": [
+      [
+        "Servicios",
+        "#servicios"
+      ],
+      [
+        "El Notario",
+        "#notario"
+      ],
+      [
+        "Ubicación",
+        "#ubicacion"
+      ],
+      [
+        "Contacto",
+        "#contacto"
+      ]
+    ],
+    "hero": {
+      "eyebrow": "Nuevo Casas Grandes · Distrito Judicial Galeana",
+      "titulo": "Su patrimonio, en orden.",
+      "texto": "Lic. Adrián Javier Contreras Sánchez, Notario Público No. 1. Antes de su cita le decimos qué documentos necesita, para que su trámite salga a la primera.",
+      "boton_principal": "Agendar cita por WhatsApp",
+      "boton_secundario": "Ver servicios"
+    },
+    "servicios": {
+      "titulo": "Servicios",
+      "intro": "Los trámites que más nos solicitan. Si el suyo no aparece, pregúntenos por WhatsApp.",
+      "nota_documentos": "Los requisitos pueden variar según cada caso; le confirmamos la lista completa antes de su cita.",
+      "lista": [
+        {
+          "id": "compraventa-inmuebles",
+          "nombre": "Compraventa de inmuebles",
+          "desc": "Escrituración de casas y locales para que la propiedad quede a nombre del comprador, con plena validez legal.",
+          "documentos": "Escritura o título del inmueble, plano y avalúo autorizados por catastro (no mayores a 1 año), predial y agua al corriente, e identificación y constancia de situación fiscal de ambas partes."
+        },
+        {
+          "id": "compraventa-terrenos",
+          "nombre": "Compraventa de terrenos",
+          "desc": "Escrituración de terrenos con revisión de antecedentes, para comprar o vender con certeza.",
+          "documentos": "Escritura o título, plano y avalúo autorizados por catastro, predial al corriente, constancia de zonificación, e identificación y constancia de situación fiscal de ambas partes."
+        },
+        {
+          "id": "donacion",
+          "nombre": "Donación de inmuebles",
+          "desc": "Transmita en vida un inmueble a un familiar o a la persona que usted decida.",
+          "documentos": "Escritura o título, plano y avalúo autorizados por catastro, predial y agua al corriente, e identificación y actas de nacimiento o matrimonio de las partes."
+        },
+        {
+          "id": "adjudicacion",
+          "nombre": "Adjudicación de inmuebles",
+          "desc": "Ponga a nombre del heredero el inmueble de una herencia, ya sea que la sucesión se haya tramitado ante juez o ante notario.",
+          "documentos": "Escritura o título, expediente o escritura de la sucesión, plano y avalúo certificados por catastro, predial y agua al corriente, e identificación del heredero y del albacea."
+        },
+        {
+          "id": "testamento",
+          "nombre": "Testamento",
+          "desc": "Establezca su voluntad sobre el destino de sus bienes y, si es necesario, designe tutor para sus hijos menores. Puede modificarlo cuantas veces quiera.",
+          "documentos": ""
+        },
+        {
+          "id": "poderes",
+          "nombre": "Poderes notariales",
+          "desc": "Autorice a una persona de su confianza para actuar en su nombre: pleitos y cobranzas, administración, dominio o un trámite en específico.",
+          "documentos": ""
+        },
+        {
+          "id": "carta-permiso",
+          "nombre": "Carta permiso para menores",
+          "desc": "Permiso de los padres para que un menor viaje o tramite pasaporte o visa.",
+          "documentos": "Acta de nacimiento del menor (no mayor a 6 meses), identificación de los padres, datos del viaje (vuelo o vehículo) y número de pasaporte de quien viaja y del acompañante."
+        },
+        {
+          "id": "cartas-testimoniales",
+          "nombre": "Cartas testimoniales",
+          "desc": "Hechos que constan ante notario: unión libre, posesión de vehículo y sostenimiento económico, entre otros.",
+          "documentos": "Identificación oficial (INE o pasaporte) del solicitante. En la mayoría se requieren 2 testigos que no sean familiares, con su identificación."
+        }
+      ]
+    },
+    "notario": {
+      "eyebrow": "El Notario",
+      "titulo": "Lic. Adrián Javier Contreras Sánchez",
+      "texto": "Notario Público No. 1 del Distrito Judicial Galeana, con residencia en Nuevo Casas Grandes.",
+      "resena": "PENDIENTE: reseña profesional del notario (3 a 5 líneas de formación y trayectoria).",
+      "cita": "El notario actúa de manera preventiva: da seguridad jurídica antes de que ocurran conflictos.",
+      "foto": {
+        "archivo": "fotos/recepcion.webp",
+        "ancho": 1260,
+        "alto": 840,
+        "alt": "Recepción de la Notaría Pública No. 1 en Nuevo Casas Grandes, con el logotipo en dorado sobre el muro azul",
+        "nota": "Foto de la recepción (no es foto personal del notario)."
+      }
+    },
+    "ubicacion": {
+      "titulo": "Ubicación y horario",
+      "boton_mapa": "Cómo llegar con Google Maps",
+      "mapa_iframe": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3440.42598122802!2d-107.91730132065429!3d30.424024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86dcad5d0abd7c83%3A0xb2450f70456284!2zTm90YXLDrWEgUMO6YmxpY2EgTsO6bWVybyAx!5e0!3m2!1ses!2smx!4v1796965286511!5m2!1ses!2smx",
+      "url_como_llegar": "https://maps.app.goo.gl/pp5rDaWgiGHq8TeD7",
+      "mapa_titulo": "Mapa de ubicación de la Notaría Pública No. 1 en Nuevo Casas Grandes",
+      "foto_fachada": null,
+      "foto_fachada_nota": "Opcional: foto de la fachada (horizontal, de día, con el número 1601-C visible). Si se agrega, va en fotos/fachada.webp y se llena este campo como notario.foto."
+    },
+    "contacto": {
+      "titulo": "¿Qué trámite necesita?",
+      "texto": "Escríbanos y le respondemos con la lista de documentos para su trámite.",
+      "formulario": {
+        "campos": [
+          "Nombre",
+          "Teléfono",
+          "Tipo de trámite",
+          "Mensaje"
+        ],
+        "consentimiento": "Acepto el aviso de privacidad.",
+        "boton": "Enviar",
+        "exito": "Gracias. Recibimos su mensaje y le responderemos en horario de atención.",
+        "error_envio": "No pudimos enviar su mensaje. Escríbanos por WhatsApp al 636 699 9500."
+      }
+    },
+    "pie": {
+      "texto": "© 2026 Notaría Pública No. 1 de Nuevo Casas Grandes",
+      "aviso": "Aviso de privacidad"
+    }
+  },
+  "pendientes": [
+    "Reseña profesional del notario.",
+    "Confirmación de los 8 servicios y validación por escrito de sus descripciones y documentos (texto legal).",
+    "Aprobación del aviso de privacidad.",
+    "Elección de diseño por escrito (WhatsApp o PDF firmado)."
+  ]
+}

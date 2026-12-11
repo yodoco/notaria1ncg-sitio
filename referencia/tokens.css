@@ -1,0 +1,32 @@
+/* Tokens de diseño · Notaría Pública No. 1
+   Diseño C · Nocturna  +  Paleta 2 · Institucional sobria
+   Cambiar aquí cambia todo el sitio. Contrastes verificados (WCAG AA). */
+:root{
+  /* Color */
+  --color-fondo:#031A32;        /* fondo general (azul del logotipo) */
+  --color-superficie:#0D2A47;   /* secciones alternas, tarjetas, formulario */
+  --color-texto:#F1F4F7;        /* texto principal sobre fondo y superficie */
+  --color-texto-2:#C3CDD8;      /* texto secundario (≥ 4.5:1 sobre superficie) */
+  --color-acento:#B7CDE2;       /* botón principal, números, enlaces, foco */
+  --color-oro:#AD853A;          /* solo filetes y detalles; nunca texto chico */
+  --color-linea:#22405E;        /* separadores */
+  --color-borde:#5D7790;        /* bordes de campos y botón secundario (≥ 3:1) */
+  --color-marfil:#F8F5EE;       /* sello detrás del logotipo */
+  --color-whatsapp:#25D366;     /* solo acciones de WhatsApp, con texto en --color-fondo */
+  --color-error:#FDA29B;
+  /* Tipografía: instaladas en Windows, Mac e iPhone; Gelasio = respaldo web de Georgia */
+  --fuente-titulos:Georgia, Gelasio, "Times New Roman", serif;
+  --fuente-texto:Verdana, "DejaVu Sans", "Noto Sans", sans-serif;
+  --texto-base:16px;
+  --interlineado:1.6;
+  /* Formas */
+  --radio-boton:2px;
+  --radio-campo:2px;
+  --alto-boton:52px;
+  --alto-campo:48px;
+  /* Espacio */
+  --ancho-max:1160px;
+  --margen-lateral:24px;
+  --espacio-seccion:96px;
+  --espacio-seccion-movil:56px;
+}
