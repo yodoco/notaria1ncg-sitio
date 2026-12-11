@@ -74,10 +74,10 @@
     "por_servicio": "Hola, quiero información sobre {servicio}."
   },
   "seo": {
-    "title": "Notaría Pública No. 1 de Nuevo Casas Grandes · Lic. Adrián Javier Contreras Sánchez",
-    "description": "Notaría Pública No. 1 en Nuevo Casas Grandes, Chihuahua. Compraventas, donaciones, testamentos, poderes y cartas notariales. Consulte requisitos y agende su cita por WhatsApp.",
+    "title": "Notaría Pública No. 1 en Nuevo Casas Grandes | Escrituras",
+    "description": "Notaría Pública No. 1 en Nuevo Casas Grandes, Chih. Escrituras, donaciones, testamentos, poderes y cartas permiso. Consulte requisitos y agende por WhatsApp.",
     "og_title": "Notaría Pública No. 1 de Nuevo Casas Grandes",
-    "og_description": "Compraventas, donaciones, testamentos, poderes y cartas notariales. Agende su cita por WhatsApp.",
+    "og_description": "Escrituras, donaciones, testamentos, poderes y cartas permiso en Nuevo Casas Grandes. Agende su cita por WhatsApp.",
     "og_image": "/og-image.png"
   },
   "secciones": {
@@ -100,38 +100,38 @@
       ]
     ],
     "hero": {
-      "eyebrow": "Nuevo Casas Grandes · Distrito Judicial Galeana",
-      "titulo": "Su patrimonio, en orden.",
+      "h1": "Notaría Pública No. 1 en Nuevo Casas Grandes",
+      "lema": "Su patrimonio, en orden.",
       "texto": "Lic. Adrián Javier Contreras Sánchez, Notario Público No. 1. Antes de su cita le decimos qué documentos necesita, para que su trámite salga a la primera.",
       "boton_principal": "Agendar cita por WhatsApp",
       "boton_secundario": "Ver servicios"
     },
     "servicios": {
       "titulo": "Servicios",
-      "intro": "Los trámites que más nos solicitan. Si el suyo no aparece, pregúntenos por WhatsApp.",
+      "intro": "Los trámites notariales que más nos solicitan en Nuevo Casas Grandes. Si el suyo no aparece, pregúntenos por WhatsApp.",
       "nota_documentos": "Los requisitos pueden variar según cada caso; le confirmamos la lista completa antes de su cita.",
       "lista": [
         {
           "id": "compraventa-inmuebles",
-          "nombre": "Compraventa de inmuebles",
+          "nombre": "Escrituras de compraventa de casas y locales",
           "desc": "Escrituración de casas y locales para que la propiedad quede a nombre del comprador, con plena validez legal.",
           "documentos": "Escritura o título del inmueble, plano y avalúo autorizados por catastro (no mayores a 1 año), predial y agua al corriente, e identificación y constancia de situación fiscal de ambas partes."
         },
         {
           "id": "compraventa-terrenos",
-          "nombre": "Compraventa de terrenos",
+          "nombre": "Escrituras de terrenos",
           "desc": "Escrituración de terrenos con revisión de antecedentes, para comprar o vender con certeza.",
           "documentos": "Escritura o título, plano y avalúo autorizados por catastro, predial al corriente, constancia de zonificación, e identificación y constancia de situación fiscal de ambas partes."
         },
         {
           "id": "donacion",
-          "nombre": "Donación de inmuebles",
+          "nombre": "Donación de casas y terrenos",
           "desc": "Transmita en vida un inmueble a un familiar o a la persona que usted decida.",
           "documentos": "Escritura o título, plano y avalúo autorizados por catastro, predial y agua al corriente, e identificación y actas de nacimiento o matrimonio de las partes."
         },
         {
           "id": "adjudicacion",
-          "nombre": "Adjudicación de inmuebles",
+          "nombre": "Adjudicación por herencia",
           "desc": "Ponga a nombre del heredero el inmueble de una herencia, ya sea que la sucesión se haya tramitado ante juez o ante notario.",
           "documentos": "Escritura o título, expediente o escritura de la sucesión, plano y avalúo certificados por catastro, predial y agua al corriente, e identificación del heredero y del albacea."
         },
@@ -143,13 +143,13 @@
         },
         {
           "id": "poderes",
-          "nombre": "Poderes notariales",
+          "nombre": "Poder notarial",
           "desc": "Autorice a una persona de su confianza para actuar en su nombre: pleitos y cobranzas, administración, dominio o un trámite en específico.",
           "documentos": ""
         },
         {
           "id": "carta-permiso",
-          "nombre": "Carta permiso para menores",
+          "nombre": "Permiso notarial para que un menor viaje",
           "desc": "Permiso de los padres para que un menor viaje o tramite pasaporte o visa.",
           "documentos": "Acta de nacimiento del menor (no mayor a 6 meses), identificación de los padres, datos del viaje (vuelo o vehículo) y número de pasaporte de quien viaja y del acompañante."
         },
@@ -163,9 +163,28 @@
     },
     "notario": {
       "eyebrow": "El Notario",
-      "titulo": "Lic. Adrián Javier Contreras Sánchez",
-      "texto": "Notario Público No. 1 del Distrito Judicial Galeana, con residencia en Nuevo Casas Grandes.",
-      "resena": "PENDIENTE: reseña profesional del notario (3 a 5 líneas de formación y trayectoria).",
+      "titulo": "¿Qué hace un notario?",
+      "texto": "Un notario es un licenciado en Derecho al que el Estado otorga fe pública mediante una patente. Lo que hace constar en una escritura queda con validez legal y se conserva en su protocolo, del que puede expedir copias certificadas cuando usted las necesite.",
+      "razones_titulo": "Por qué importa en una comunidad",
+      "razones": [
+        [
+          "Previene conflictos.",
+          "Revisa documentos, antecedentes e impuestos antes de que usted firme, no cuando ya hay un problema."
+        ],
+        [
+          "Es imparcial.",
+          "Explica a todas las partes el alcance y las consecuencias de lo que firman, sin favorecer a ninguna."
+        ],
+        [
+          "Protege el patrimonio de las familias.",
+          "Con escrituras, testamentos y donaciones en regla, la casa o el terreno pasa a quien debe, sin juicios largos ni costosos."
+        ],
+        [
+          "Da certeza a la economía local.",
+          "Bancos, compradores y autoridades confían en una escritura pública; eso permite vender, heredar, invertir o pedir un crédito."
+        ]
+      ],
+      "al_frente": "Al frente de la notaría: Lic. Adrián Javier Contreras Sánchez, Notario Público No. 1 del Distrito Judicial Galeana, con residencia en Nuevo Casas Grandes.",
       "cita": "El notario actúa de manera preventiva: da seguridad jurídica antes de que ocurran conflictos.",
       "foto": {
         "archivo": "fotos/recepcion.webp",
@@ -173,7 +192,8 @@
         "alto": 840,
         "alt": "Recepción de la Notaría Pública No. 1 en Nuevo Casas Grandes, con el logotipo en dorado sobre el muro azul",
         "nota": "Foto de la recepción (no es foto personal del notario)."
-      }
+      },
+      "fuente": "Ley del Notariado del Estado de Chihuahua, arts. 2, 7 fr. IV y 37."
     },
     "ubicacion": {
       "titulo": "Ubicación y horario",
@@ -182,7 +202,8 @@
       "url_como_llegar": "https://maps.app.goo.gl/pp5rDaWgiGHq8TeD7",
       "mapa_titulo": "Mapa de ubicación de la Notaría Pública No. 1 en Nuevo Casas Grandes",
       "foto_fachada": null,
-      "foto_fachada_nota": "Opcional: foto de la fachada (horizontal, de día, con el número 1601-C visible). Si se agrega, va en fotos/fachada.webp y se llena este campo como notario.foto."
+      "foto_fachada_nota": "Opcional: foto de la fachada (horizontal, de día, con el número 1601-C visible). Si se agrega, va en fotos/fachada.webp y se llena este campo como notario.foto.",
+      "zona": "Atendemos a Nuevo Casas Grandes, Casas Grandes, Janos y la región."
     },
     "contacto": {
       "titulo": "¿Qué trámite necesita?",
@@ -206,9 +227,9 @@
     }
   },
   "pendientes": [
-    "Reseña profesional del notario.",
-    "Confirmación de los 8 servicios y validación por escrito de sus descripciones y documentos (texto legal).",
-    "Aprobación del aviso de privacidad.",
-    "Elección de diseño por escrito (WhatsApp o PDF firmado)."
+    "Visto bueno del notario al texto «¿Qué hace un notario?».",
+    "Confirmación de los 8 servicios (nombres incluidos) y validación por escrito de sus descripciones y documentos (texto legal).",
+    "Documentos básicos de testamento y de poder notarial.",
+    "Confirmar los municipios de la frase de zona que atiende."
   ]
 }

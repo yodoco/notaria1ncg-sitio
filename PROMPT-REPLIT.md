@@ -56,13 +56,14 @@ Criterios para pasar a la fase 2:
 ## Fase 2 · Contenido desde el JSON
 
 ```
-Fase 2. Conecta todos los componentes a src/data/sitio.json; ya no debe quedar texto escrito a mano en los componentes. Los servicios se generan con un map de secciones.servicios.lista; si "documentos" viene vacío, no se muestra esa línea. Cada enlace de WhatsApp se arma con telefonos.whatsapp_e164 (sin el +) y el mensaje: whatsapp.general para el botón principal y el flotante, y whatsapp.por_servicio con el nombre del servicio en minúsculas para cada servicio, codificado con encodeURIComponent. El botón Llamar usa tel: con telefonos.fijo_e164. Conserva los atributos data-evento, data-ubicacion y data-servicio de la referencia.
+Fase 2. Conecta todos los componentes a src/data/sitio.json; ya no debe quedar texto escrito a mano en los componentes. Los servicios se generan con un map de secciones.servicios.lista; si "documentos" viene vacío, no se muestra esa línea. Cada enlace de WhatsApp se arma con telefonos.whatsapp_e164 (sin el +) y el mensaje: whatsapp.general para el botón principal y el flotante, y whatsapp.por_servicio con el nombre del servicio en minúsculas para cada servicio, codificado con encodeURIComponent. El botón Llamar usa tel: con telefonos.fijo_e164. Conserva los atributos data-evento, data-ubicacion y data-servicio de la referencia. SEO de la estructura: el único H1 de la página es secciones.hero.h1, con el estilo del renglón chico (.eye); el lema secciones.hero.lema va en un <p class="lema"> con el estilo grande, igual que en la referencia. En El Notario, el H2 es notario.titulo, las razones van en una lista <ul> (texto en negritas + explicación) bajo un H3 con notario.razones_titulo, y notario.al_frente va al final en texto chico. En Ubicación muestra ubicacion.zona debajo de la dirección.
 ```
 
 Criterios:
 - [ ] Cambiar un texto en `sitio.json` lo cambia en el sitio.
 - [ ] Cada "Preguntar por WhatsApp" abre el chat con el nombre de su servicio.
-- [ ] La reseña del notario muestra el recuadro PENDIENTE.
+- [ ] La página tiene un solo H1 ("Notaría Pública No. 1 en Nuevo Casas Grandes") y el lema se ve igual de grande que en la referencia.
+- [ ] El Notario muestra "¿Qué hace un notario?", las 4 razones y la línea "Al frente de la notaría".
 - [ ] La foto de la recepción sale con su texto alternativo, width/height y carga diferida (loading="lazy"). Si ubicacion.foto_fachada tiene datos, se muestra arriba del mapa; si es null, no aparece.
 
 ## Fase 3 · Formulario, mapa y botón flotante
@@ -80,7 +81,7 @@ Criterios:
 ## Fase 4 · SEO y datos estructurados
 
 ```
-Fase 4. En Base.astro agrega title y meta description desde sitio.json (seo), canonical, Open Graph, Twitter card, theme-color y favicons (public/favicon.ico, public/favicon.svg y public/apple-touch-icon.png). En el encabezado usa public/logo-notaria1-reducido.svg (versión sin arcos para tamaños chicos) y en la sección del notario public/logo-notaria1.svg. Copia el JSON-LD tipo "Notary" de kit/referencia/index.html y genéralo desde sitio.json. Agrega sitemap con @astrojs/sitemap, robots.txt que lo enlace y la página 404 con el mismo encabezado y pie. La página del aviso de privacidad se genera desde kit/contenido/aviso-de-privacidad.md, pero sin el recuadro que dice "Borrador".
+Fase 4. En Base.astro agrega title y meta description desde sitio.json (seo), canonical, Open Graph, Twitter card, theme-color y favicons (public/favicon.ico, public/favicon.svg y public/apple-touch-icon.png). En el encabezado usa public/logo-notaria1-reducido.svg (versión sin arcos para tamaños chicos) y en la sección del notario public/logo-notaria1.svg. Copia el JSON-LD tipo "Notary" de kit/referencia/index.html y genéralo desde sitio.json, incluido alternateName con negocio.nombre y negocio.nombre_google ("Notaría Pública Número 1", como en el perfil de Google). Agrega sitemap con @astrojs/sitemap, robots.txt que lo enlace y la página 404 con el mismo encabezado y pie. La página del aviso de privacidad se genera desde kit/contenido/aviso-de-privacidad.md, pero sin el recuadro que dice "Borrador".
 ```
 
 Criterios:

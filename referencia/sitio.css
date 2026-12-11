@@ -40,7 +40,8 @@ a:hover{color:var(--color-texto)}
 .hero{padding:96px 0 120px}
 .hero .in{display:flex;flex-direction:column;gap:28px}
 .eye{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--color-acento)}
-.hero h1{max-width:980px;font-size:clamp(46px,8vw,108px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+.hero h1.eye{font-family:var(--fuente-texto)}
+.lema{font-family:var(--fuente-titulos);font-weight:700;max-width:980px;font-size:clamp(46px,8vw,108px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
 .filete{width:120px;height:2px;background:var(--color-oro)}
 .lead{font-size:19px;max-width:620px;color:var(--color-texto-2)}
 /* Secciones */
@@ -68,6 +69,11 @@ a:hover{color:var(--color-texto)}
 .foto{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--color-linea)}
 .fachada{margin-bottom:16px}
 blockquote{margin:0;padding-left:20px;border-left:2px solid var(--color-oro);font-family:var(--fuente-titulos);font-size:24px;line-height:1.4;max-width:460px}
+.razones-t{font-size:20px;margin-top:8px}
+.razones{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.razones li{padding-left:18px;border-left:2px solid var(--color-oro);color:var(--color-texto-2)}
+.razones b{color:var(--color-texto)}
+.al-frente{font-size:14px;color:var(--color-texto-2);border-top:1px solid var(--color-linea);padding-top:14px}
 .pendiente{border:1.5px dashed var(--color-oro);padding:12px 14px;color:var(--color-texto-2);font-size:14px}
 /* Ubicación */
 address{font-style:normal}

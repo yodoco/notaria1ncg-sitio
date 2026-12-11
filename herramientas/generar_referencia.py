@@ -53,7 +53,7 @@ for h in N["horario"]:
             dias, ab, ci = h[k]
             hrs.append({"@type": "OpeningHoursSpecification", "dayOfWeek": dias, "opens": ab, "closes": ci})
 LD = {
-    "@context": "https://schema.org", "@type": "Notary", "name": N["nombre_largo"], "url": D["sitio"]["url"],
+    "@context": "https://schema.org", "@type": "Notary", "name": N["nombre_largo"], "alternateName": [N["nombre"], N["nombre_google"]], "url": D["sitio"]["url"],
     "logo": D["sitio"]["url"] + "/logo-notaria1.png", "image": [D["sitio"]["url"] + SEO["og_image"]] + ([D["sitio"]["url"] + "/" + SEC["notario"]["foto"]["archivo"]] if SEC["notario"].get("foto") else []),
     "telephone": N["telefonos"]["whatsapp_e164"], "email": N["correo"],
     "address": {"@type": "PostalAddress", "streetAddress": DIR["calle"] + ", " + DIR["colonia"], "postalCode": DIR["cp"],
@@ -101,6 +101,7 @@ for i, s in enumerate(SEC["servicios"]["lista"]):
 opts += "<option>Otro trámite</option>"
 hor = "".join(f'<div class="hr"><span>{e(h["dias"])}</span><span>{e(h["texto"])}</span></div>' for h in N["horario"])
 NT, UB, CT = SEC["notario"], SEC["ubicacion"], SEC["contacto"]
+razones = "".join(f'<li><b>{e(a)}</b> {e(b)}</li>' for a, b in NT["razones"])
 def foto(f, cls):
     return (f'<img class="{cls}" src="../assets/{f["archivo"]}" alt="{e(f["alt"])}" width="{f["ancho"]}" height="{f["alto"]}" loading="lazy" decoding="async">')
 if NT.get("foto"):
@@ -123,8 +124,8 @@ INDEX = head(SEO["title"], SEO["description"], D["sitio"]["url"] + "/") + f'''
 {header()}
 <main id="contenido">
 <section class="hero" id="inicio"><div class="in">
-<p class="eye">{e(H["eyebrow"])}</p>
-<h1>{e(H["titulo"])}</h1>
+<h1 class="eye">{e(H["h1"])}</h1>
+<p class="lema">{e(H["lema"])}</p>
 <div class="filete" aria-hidden="true"></div>
 <p class="lead">{e(H["texto"])}</p>
 <div class="acc">{wa("btn", e(H["boton_principal"]), D["whatsapp"]["general"], "hero")}<a class="btn2" href="#servicios">{e(H["boton_secundario"])}</a></div>
@@ -140,12 +141,16 @@ INDEX = head(SEO["title"], SEO["description"], D["sitio"]["url"] + "/") + f'''
 <section class="sec" id="notario" aria-labelledby="t-not"><div class="in g2 centro">
 {bloque_notario}
 <div class="col rv"><p class="eye">{e(NT["eyebrow"])}</p><h2 id="t-not">{e(NT["titulo"])}</h2>
-<p class="lead">{e(NT["texto"])}</p><p class="pendiente">{e(NT["resena"])}</p></div>
+<p class="lead">{e(NT["texto"])}</p>
+<h3 class="razones-t">{e(NT["razones_titulo"])}</h3>
+<ul class="razones">{razones}</ul>
+<p class="al-frente">{e(NT["al_frente"])}</p></div>
 </div></section>
 
 <section class="sec sup" id="ubicacion" aria-labelledby="t-ubi"><div class="in g2">
 <div class="col rv"><h2 id="t-ubi">{e(UB["titulo"])}</h2>
 <address class="lead">{e(DIR["calle"])}, {e(DIR["colonia"])}<br>C.P. {e(DIR["cp"])}, {e(DIR["ciudad"])}, {e(DIR["estado_abrev"])}</address>
+<p class="txt2">{e(UB["zona"])}</p>
 <div class="horario">{hor}</div>
 <a class="lnk-flecha" href="{UB["url_como_llegar"]}" target="_blank" rel="noopener" data-evento="maps_click">{e(UB["boton_mapa"])} →</a></div>
 {bloque_mapa}

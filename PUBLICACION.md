@@ -57,6 +57,7 @@ En Squarespace › Dominios › notaria1ncg.com › DNS:
 - Agrega el teléfono fijo 636 688 1930 como número adicional; el principal sigue siendo 636 699 9500.
 - Verifica que dirección y horario sean idénticos a los del sitio.
 - Pide a 5 o 10 clientes recientes que dejen una reseña; el perfil todavía no tiene.
+- Pide la corrección en directorios que aún muestran al notario anterior de la Notaría 1 con otra dirección y teléfono, como Justia (mexico.justia.com/estatales/chihuahua/notarias). Nombre, dirección y teléfono deben coincidir en todas partes.
 
 ## 8. Revisión después de publicar
 
