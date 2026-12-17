@@ -18,7 +18,7 @@ img{max-width:100%}
 .hd{border-bottom:1px solid var(--color-linea)}
 .hd-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
 .marca{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--color-texto)}
-.marca-t{font-family:var(--fuente-titulos);font-size:20px;font-weight:700;line-height:1.15}
+.marca-t{font-family:var(--fuente-titulos);font-size:20px;font-weight:700;line-height:1.15;white-space:nowrap}
 .marca-t small{display:block;font-family:var(--fuente-texto);font-size:12px;font-weight:400;letter-spacing:.06em;color:var(--color-texto-2)}
 .sello-chico{width:52px;height:52px;border-radius:50%;background:var(--color-marfil);display:flex;align-items:center;justify-content:center;flex:none}
 .sello-chico img{width:32px;height:26px;object-fit:contain}
@@ -262,6 +262,19 @@ address{font-style:normal}
   .ft-g{grid-template-columns:1fr;gap:32px}
   .grupo li{flex-direction:column;gap:6px}
   .fab{width:54px;height:54px;right:16px;bottom:16px}
+}
+
+/* Celular angosto */
+@media (max-width:400px){
+  .hd .marca{gap:10px}
+  .hd .marca-t{font-size:15px}
+  .menu-movil summary{padding:0 12px}
+  .hd-in{gap:10px}
+}
+@media (max-width:350px){
+  .hd .marca-t{font-size:13.5px}
+  .hd .sello-chico{width:38px;height:38px}
+  .hd .sello-chico img{width:24px;height:20px}
 }
 
 /* Impresión: solo la lista de documentos cuando se usa el botón "Imprimir" */

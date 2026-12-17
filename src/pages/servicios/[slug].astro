@@ -17,7 +17,7 @@ const migas = [
 ];
 const schema = [schemaServicio(s), schemaFAQ(s.preguntas)];
 const relacionados = s.relacionados.map((r: string) => porSlug[r]).filter(Boolean);
-const urlWA = waServicio(s.nombre_corto ?? s.nombre);
+const urlWA = waServicio(s.nombre.replace(/\s*\(.*\)$/, ''));
 ---
 <Base titulo={s.titulo_seo} descripcion={s.descripcion_seo} schema={schema} migas={migas}>
 
