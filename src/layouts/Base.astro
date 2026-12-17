@@ -1,0 +1,131 @@
+---
+import '@fontsource/gelasio/400.css';
+import '@fontsource/gelasio/700.css';
+import '../estilos/tokens.css';
+import '../estilos/sitio.css';
+import Encabezado from '../components/Encabezado.astro';
+import Pie from '../components/Pie.astro';
+import Migas from '../components/Migas.astro';
+import S from '../datos/sitio.json';
+import { abs, schemaMigas } from '../lib/util.js';
+
+interface Props {
+  titulo: string;
+  descripcion: string;
+  schema?: object[];
+  migas?: { nombre: string; ruta: string }[];
+  imagen?: string;
+  noindex?: boolean;
+}
+const { titulo, descripcion, schema = [], migas, imagen = '/og-image.png', noindex = false } = Astro.props;
+const canonica = abs(Astro.url.pathname);
+const datos = migas ? [...schema, schemaMigas(migas)] : schema;
+const ga = S.config.ga_id;
+---
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{titulo}</title>
+<meta name="description" content={descripcion}>
+<link rel="canonical" href={canonica}>
+{noindex && <meta name="robots" content="noindex">}
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Notaría Pública No. 1 de Nuevo Casas Grandes">
+<meta property="og:title" content={titulo}>
+<meta property="og:description" content={descripcion}>
+<meta property="og:url" content={canonica}>
+<meta property="og:image" content={abs(imagen)}>
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#031A32">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Resumen para asistentes de IA">
+{datos.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
+{ga && (
+  <>
+    <script async src={`https://www.googletagmanager.com/gtag/js?id=${ga}`}></script>
+    <script is:inline define:vars={{ ga }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',ga);</script>
+  </>
+)}
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<Encabezado />
+<main id="contenido">
+  {migas && <Migas migas={migas} />}
+  <slot />
+</main>
+<Pie />
+<script>
+  // Menú móvil, eventos de Analytics, impresión de documentos y formulario de contacto.
+  document.querySelectorAll('.menu-movil a').forEach((a) => a.addEventListener('click', () => { const d = a.closest('details'); if (d) d.open = false; }));
+  document.addEventListener('click', (ev) => {
+    const el = (ev.target as HTMLElement).closest<HTMLElement>('[data-evento]');
+    const g = (window as any).gtag;
+    if (!el || typeof g !== 'function') return;
+    g('event', el.dataset.evento, { ubicacion: el.dataset.ubicacion || '', servicio: el.dataset.servicio || '' });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-imprimir]').forEach((b) => b.addEventListener('click', () => {
+    document.body.classList.add('solo-docs');
+    window.print();
+    setTimeout(() => document.body.classList.remove('solo-docs'), 500);
+  }));
+
+  const f = document.getElementById('form-contacto') as HTMLFormElement | null;
+  if (f) {
+    const aviso = f.querySelector<HTMLElement>('.aviso-form')!;
+    const reglas: Record<string, (i: any) => boolean> = {
+      nombre: (i) => i.value.trim().length > 1,
+      telefono: (i) => i.value.replace(/\D/g, '').length === 10,
+      consentimiento: (i) => i.checked,
+    };
+    const mostrar = (txt: string, mal = false) => { aviso.textContent = txt; aviso.classList.toggle('mal', mal); aviso.hidden = false; };
+    f.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      aviso.hidden = true;
+      let primero: HTMLElement | null = null;
+      for (const [nombre, valida] of Object.entries(reglas)) {
+        const i = f.elements.namedItem(nombre) as HTMLInputElement, ok = valida(i), err = document.getElementById('e-' + nombre);
+        i.setAttribute('aria-invalid', String(!ok));
+        if (err) { err.hidden = ok; i.setAttribute('aria-describedby', err.id); }
+        if (!ok && !primero) primero = i;
+      }
+      if (primero) { primero.focus(); return; }
+      const d = new FormData(f);
+      if (d.get('botcheck')) return;
+      const g = (window as any).gtag;
+      if (typeof g === 'function') g('event', 'form_submit', { tramite: d.get('tramite') || '' });
+      const clave = f.dataset.clave;
+      if (!clave) {
+        // Sin servicio de formularios configurado: se abre WhatsApp con el mensaje escrito.
+        const txt = `Hola, soy ${d.get('nombre')} (tel. ${d.get('telefono')}).` + (d.get('tramite') ? ` Trámite: ${d.get('tramite')}.` : '') + (d.get('mensaje') ? ` ${d.get('mensaje')}` : '');
+        window.open(`https://wa.me/${f.dataset.wa}?text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
+        mostrar(f.dataset.sinServicio!);
+        return;
+      }
+      d.set('access_key', clave);
+      d.delete('consentimiento');
+      const boton = f.querySelector('button')!;
+      boton.disabled = true;
+      try {
+        const r = await fetch(f.dataset.endpoint!, { method: 'POST', headers: { Accept: 'application/json' }, body: d });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || j.success === false) throw new Error('envío');
+        mostrar(f.dataset.exito!);
+        f.reset();
+      } catch {
+        mostrar(f.dataset.error!, true);
+      } finally {
+        boton.disabled = false;
+      }
+    });
+  }
+</script>
+</body>
+</html>

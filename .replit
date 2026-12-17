@@ -1,0 +1,12 @@
+# Replit solo publica este sitio. El código se construye y prueba fuera de Replit
+# y la carpeta dist/ ya viene lista en el repositorio (no hay que construir nada aquí).
+modules = ["nodejs-22"]
+run = "node herramientas/vista-previa.mjs"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[deployment]
+deploymentTarget = "static"
+publicDir = "dist"

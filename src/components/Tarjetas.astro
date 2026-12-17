@@ -1,0 +1,17 @@
+---
+import Icono from './Icono.astro';
+import { rutaServicio } from '../lib/util.js';
+interface Props { lista: any[]; tres?: boolean; nivel?: 'h2' | 'h3' }
+const { lista, tres = false, nivel = 'h3' } = Astro.props;
+const H = nivel;
+---
+<div class:list={['tarjetas', { tres }]}>
+  {lista.map((s) => (
+    <article class="tarjeta">
+      <span class="icono-t"><Icono n={s.icono} /></span>
+      <H><a href={rutaServicio(s.slug)}>{s.nombre}</a></H>
+      <p>{s.corto}</p>
+      <span class="mas" aria-hidden="true">Ver requisitos →</span>
+    </article>
+  ))}
+</div>

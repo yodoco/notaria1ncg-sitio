@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Tarjetas from '../components/Tarjetas.astro';
+import { principales } from '../lib/util.js';
+---
+<Base titulo="Página no encontrada | Notaría Pública No. 1" descripcion="La página que busca no existe. Vea los servicios de la Notaría Pública No. 1 de Nuevo Casas Grandes." noindex>
+  <section class="tramite-hero"><div class="in">
+    <p class="eye">Error 404</p>
+    <h1>No encontramos esta página</h1>
+    <p class="lead">Puede que la dirección haya cambiado. Estos son nuestros trámites principales:</p>
+    <div class="acc"><a class="btn" href="/">Ir al inicio</a><a class="btn2" href="/servicios/">Ver servicios</a></div>
+  </div></section>
+  <section class="sec sup"><div class="in"><Tarjetas lista={principales} nivel="h2" /></div></section>
+</Base>

@@ -1,0 +1,28 @@
+---
+import Icono from './Icono.astro';
+import { wa } from '../lib/util.js';
+const ruta = Astro.url.pathname;
+const actual = (r: string) => (r === '/' ? ruta === '/' : ruta.startsWith(r)) ? 'page' : undefined;
+const enlaces = [
+  { ruta: '/', nombre: 'Inicio' },
+  { ruta: '/servicios/', nombre: 'Servicios' },
+  { ruta: '/contacto/', nombre: 'Contacto' },
+];
+---
+<header class="hd"><div class="in hd-in">
+  <a class="marca" href="/" aria-label="Notaría Pública No. 1, Nuevo Casas Grandes: ir al inicio">
+    <span class="sello-chico"><img src="/logo-notaria1-reducido.svg" alt="" width="36" height="29"></span>
+    <span class="marca-t">Notaría Pública No. 1<small>Nuevo Casas Grandes</small></span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    {enlaces.map((e) => <a href={e.ruta} aria-current={actual(e.ruta)}>{e.nombre}</a>)}
+    <a class="btn wa" href={wa()} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="encabezado"><Icono n="whatsapp" />WhatsApp</a>
+  </nav>
+  <details class="menu-movil">
+    <summary>Menú</summary>
+    <nav aria-label="Principal (celular)">
+      {enlaces.map((e) => <a href={e.ruta} aria-current={actual(e.ruta)}>{e.nombre}</a>)}
+      <a href="/aviso-de-privacidad/">Aviso de privacidad</a>
+    </nav>
+  </details>
+</div></header>

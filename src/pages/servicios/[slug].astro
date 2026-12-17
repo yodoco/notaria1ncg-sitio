@@ -1,0 +1,95 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icono from '../../components/Icono.astro';
+import Tarjetas from '../../components/Tarjetas.astro';
+import Preguntas from '../../components/Preguntas.astro';
+import SV from '../../datos/servicios.json';
+import { N, tel, waServicio, porSlug, rutaServicio, schemaServicio, schemaFAQ } from '../../lib/util.js';
+
+export function getStaticPaths() {
+  return SV.principales.map((s) => ({ params: { slug: s.slug }, props: { s } }));
+}
+const { s } = Astro.props;
+const migas = [
+  { nombre: 'Inicio', ruta: '/' },
+  { nombre: 'Servicios', ruta: '/servicios/' },
+  { nombre: s.nombre_corto ?? s.nombre, ruta: rutaServicio(s.slug) },
+];
+const schema = [schemaServicio(s), schemaFAQ(s.preguntas)];
+const relacionados = s.relacionados.map((r: string) => porSlug[r]).filter(Boolean);
+const urlWA = waServicio(s.nombre_corto ?? s.nombre);
+---
+<Base titulo={s.titulo_seo} descripcion={s.descripcion_seo} schema={schema} migas={migas}>
+
+  <section class="tramite-hero" aria-labelledby="t-h"><div class="in">
+    <span class="icono-g"><Icono n={s.icono} grosor={1.5} /></span>
+    <p class="eye">Servicio notarial en Nuevo Casas Grandes</p>
+    <h1 id="t-h">{s.nombre}</h1>
+    <div class="filete" aria-hidden="true"></div>
+    <p class="lead">{s.lead}</p>
+    <div class="acc">
+      <a class="btn wa" href={urlWA} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="tramite_portada" data-servicio={s.nombre}><Icono n="whatsapp" />Solicitar por WhatsApp</a>
+      <a class="btn2" href="#documentos"><Icono n="documentos" />Ver documentos</a>
+    </div>
+  </div></section>
+
+  <section class="sec sup" aria-labelledby="t-que"><div class="in g2">
+    <div class="col">
+      <h2 id="t-que" class="h2m">¿En qué consiste?</h2>
+      <div class="prosa">{s.que_es.map((p: string) => <p>{p}</p>)}</div>
+    </div>
+    <div class="col">
+      <h2 class="h2m">¿Cuándo lo necesita?</h2>
+      <ul class="lista-p">{s.para_quien.map((p: string) => <li>{p}</li>)}</ul>
+    </div>
+  </div></section>
+
+  <section class="sec imprimible" id="documentos" aria-labelledby="t-docs"><div class="in">
+    <div class="imp-cab"><p><b>Notaría Pública No. 1 · Nuevo Casas Grandes</b><br>{N.direccion.calle}, {N.direccion.colonia} · WhatsApp {N.telefonos.whatsapp} · Tel. {N.telefonos.fijo}</p></div>
+    <div class="cab">
+      <p class="eye no-imp">Documentos</p>
+      <h2 id="t-docs">Documentos básicos</h2>
+      <p class="intro">Ténganlos a la mano antes de su cita. {SV.nota_requisitos}</p>
+    </div>
+    <ol class="docs-lista">{s.documentos.map((d: string) => <li>{d}</li>)}</ol>
+    <div class="acc docs-acc">
+      <a class="btn wa" href={urlWA} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="tramite_documentos" data-servicio={s.nombre}><Icono n="whatsapp" />Enviar mis documentos por WhatsApp</a>
+      <button class="btn2" type="button" data-imprimir><Icono n="imprimir" />Imprimir lista</button>
+    </div>
+  </div></section>
+
+  <section class="sec sup" aria-labelledby="t-pasos"><div class="in g2">
+    <div class="col">
+      <p class="eye">Paso a paso</p>
+      <h2 id="t-pasos">Cómo es el trámite</h2>
+      <p class="intro">Le acompañamos desde el primer mensaje hasta la entrega de su documento.</p>
+    </div>
+    <ol class="pasos-v">{s.pasos.map((p: string) => <li>{p}</li>)}</ol>
+  </div></section>
+
+  <section class="sec" aria-labelledby="t-faq"><div class="in">
+    <div class="cab">
+      <p class="eye">Preguntas frecuentes</p>
+      <h2 id="t-faq">Dudas sobre {s.frase}</h2>
+    </div>
+    <Preguntas lista={s.preguntas} abrirPrimera />
+  </div></section>
+
+  <section class="sec sup cta-banda" aria-labelledby="t-cta"><div class="in">
+    <div>
+      <h2 id="t-cta">¿Quiere iniciar su trámite?</h2>
+      <p>Escríbanos por WhatsApp: le confirmamos los documentos de su caso y le enviamos una cotización.</p>
+    </div>
+    <div class="acc">
+      <a class="btn wa" href={urlWA} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="tramite_cierre" data-servicio={s.nombre}><Icono n="whatsapp" />Solicitar por WhatsApp</a>
+      <a class="btn2" href={tel} data-evento="tel_click" data-ubicacion="tramite"><Icono n="telefono" />Llamar {N.telefonos.fijo}</a>
+    </div>
+  </div></section>
+
+  <section class="sec" aria-labelledby="t-rel"><div class="in">
+    <div class="cab"><h2 id="t-rel" style="font-size:clamp(28px,3.4vw,40px)">Trámites relacionados</h2></div>
+    <Tarjetas lista={relacionados} tres />
+    <a class="btn2 ver-todos" href="/servicios/">Ver todos los servicios</a>
+  </div></section>
+
+</Base>

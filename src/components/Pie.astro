@@ -1,0 +1,49 @@
+---
+import Icono from './Icono.astro';
+import { N, wa, tel, correo, principales, rutaServicio } from '../lib/util.js';
+const iconoPago: Record<string, string> = { Visa: 'tarjeta', Mastercard: 'tarjeta', SPEI: 'transferencia', Efectivo: 'efectivo' };
+const anio = new Date().getFullYear();
+---
+<footer class="ft">
+  <div class="in">
+    <div class="ft-g">
+      <div>
+        <a class="marca" href="/"><span class="sello-chico"><img src="/logo-notaria1-reducido.svg" alt="" width="36" height="29" loading="lazy"></span><span class="marca-t">Notaría Pública No. 1<small>Nuevo Casas Grandes</small></span></a>
+        <address>
+          <span class="dato"><Icono n="ubicacion" /><span>{N.direccion.calle}, {N.direccion.colonia}<br>C.P. {N.direccion.cp}, {N.direccion.ciudad}, {N.direccion.estado_abrev}</span></span>
+          <a class="lnk-flecha" href={N.url_como_llegar} target="_blank" rel="noopener" data-evento="maps_click" data-ubicacion="pie">Cómo llegar →</a>
+        </address>
+        <p style="margin-top:10px">{N.cargo}: {N.notario}.</p>
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href={wa()} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="pie">WhatsApp {N.telefonos.whatsapp}</a></li>
+          <li><a href={tel} data-evento="tel_click" data-ubicacion="pie">Teléfono {N.telefonos.fijo}</a></li>
+          <li><a href={correo} data-evento="email_click" data-ubicacion="pie">{N.correo}</a></li>
+          {N.horario.map((h) => <li>{h.dias}: {h.texto}</li>)}
+        </ul>
+      </div>
+      <div>
+        <h2>Servicios</h2>
+        <ul>
+          {principales.map((s) => <li><a href={rutaServicio(s.slug)}>{s.nombre_corto ?? s.nombre}</a></li>)}
+          <li><a href="/servicios/"><b>Todos los servicios</b></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Formas de pago</h2>
+        <div class="pagos" aria-label="Formas de pago aceptadas">
+          {N.formas_pago.map((f) => <span class="pago"><Icono n={iconoPago[f] ?? 'tarjeta'} />{f}</span>)}
+        </div>
+        <h2 style="margin-top:28px">Legal</h2>
+        <ul><li><a href="/aviso-de-privacidad/">Aviso de privacidad</a></li></ul>
+      </div>
+    </div>
+    <div class="ft-base">
+      <span>© {anio} {N.nombre_largo}</span>
+      <a href="/aviso-de-privacidad/">Aviso de privacidad</a>
+    </div>
+  </div>
+</footer>
+<a class="fab" href={wa()} target="_blank" rel="noopener" aria-label={`Escribir por WhatsApp al ${N.telefonos.whatsapp}`} data-evento="whatsapp_click" data-ubicacion="flotante"><Icono n="whatsapp" /></a>

@@ -1,0 +1,12 @@
+---
+interface Props { lista: { p: string; r: string }[]; abrirPrimera?: boolean }
+const { lista, abrirPrimera = false } = Astro.props;
+---
+<div class="faq">
+  {lista.map((q, i) => (
+    <details open={abrirPrimera && i === 0}>
+      <summary>{q.p}</summary>
+      <p class="resp">{q.r}</p>
+    </details>
+  ))}
+</div>

@@ -1,0 +1,7 @@
+---
+import { N } from '../lib/util.js';
+---
+<div class="horario">
+  {N.horario.map((h) => <div class="hr"><span>{h.dias}</span><span>{h.texto}</span></div>)}
+</div>
+<p class="horario-nota">{N.horario_nota}</p>

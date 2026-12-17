@@ -1,0 +1,70 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icono from '../../components/Icono.astro';
+import Tarjetas from '../../components/Tarjetas.astro';
+import S from '../../datos/sitio.json';
+import SV from '../../datos/servicios.json';
+import { wa, waConsulta, principales, abs, rutaServicio, ID_NOTARIA } from '../../lib/util.js';
+
+const P = S.paginas.servicios;
+const migas = [{ nombre: 'Inicio', ruta: '/' }, { nombre: 'Servicios', ruta: '/servicios/' }];
+const schema = [{
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Servicios notariales',
+  url: abs('/servicios/'),
+  about: { '@id': ID_NOTARIA },
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: [
+      ...principales.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.nombre, url: abs(rutaServicio(s.slug)) })),
+      ...SV.otros.flatMap((g) => g.items).map((it, i) => ({ '@type': 'ListItem', position: principales.length + i + 1, name: it.nombre })),
+    ],
+  },
+}];
+---
+<Base titulo={P.titulo} descripcion={P.descripcion} schema={schema} migas={migas}>
+
+  <section class="tramite-hero" aria-labelledby="t-h"><div class="in">
+    <p class="eye">Notaría Pública No. 1 · Nuevo Casas Grandes</p>
+    <h1 id="t-h">Servicios notariales</h1>
+    <div class="filete" aria-hidden="true"></div>
+    <p class="lead">Escrituras, herencias, testamentos, poderes, cartas y trámites para empresas. Los ocho trámites que más nos solicitan tienen su página con la lista de documentos, los pasos y las preguntas frecuentes.</p>
+    <div class="acc">
+      <a class="btn wa" href={wa()} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="servicios"><Icono n="whatsapp" />Preguntar por WhatsApp</a>
+    </div>
+  </div></section>
+
+  <section class="sec sup" aria-labelledby="t-princ"><div class="in">
+    <div class="cab">
+      <p class="eye">Trámites principales</p>
+      <h2 id="t-princ">Requisitos, pasos y preguntas frecuentes</h2>
+    </div>
+    <Tarjetas lista={principales} />
+  </div></section>
+
+  <section class="sec" aria-labelledby="t-otros"><div class="in">
+    <div class="cab">
+      <p class="eye">Más servicios</p>
+      <h2 id="t-otros">Otros trámites que atendemos</h2>
+      <p class="intro">Pregúntenos por WhatsApp: le decimos qué documentos necesita y le damos una cotización de su caso.</p>
+    </div>
+    <div class="grupos">
+      {SV.otros.map((g) => (
+        <div class="grupo rv">
+          <h3><span class="icono-t"><Icono n={g.icono} /></span>{g.grupo}</h3>
+          <ul>
+            {g.items.map((it) => (
+              <li>
+                <div><b>{it.nombre}</b><span>{it.texto}</span></div>
+                <a href={waConsulta(it.nombre)} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="catalogo" data-servicio={it.nombre} aria-label={`Preguntar por WhatsApp sobre ${it.nombre.toLowerCase()}`}>Preguntar →</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+    <p class="nota">{SV.nota_requisitos} Los costos dependen de cada trámite: le damos una cotización por WhatsApp.</p>
+  </div></section>
+
+</Base>

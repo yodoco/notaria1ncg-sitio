@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import S from '../datos/sitio.json';
+import { Content } from '../contenido/aviso-de-privacidad.md';
+const P = S.paginas.aviso;
+const migas = [{ nombre: 'Inicio', ruta: '/' }, { nombre: 'Aviso de privacidad', ruta: '/aviso-de-privacidad/' }];
+---
+<Base titulo={P.titulo} descripcion={P.descripcion} migas={migas}>
+  <section class="sec" style="padding-top:48px"><div class="in legal">
+    <h1>Aviso de privacidad</h1>
+    <Content />
+  </div></section>
+</Base>

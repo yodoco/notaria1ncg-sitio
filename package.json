@@ -1,0 +1,17 @@
+{
+  "name": "notaria1ncg-sitio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sitio web de la Notaría Pública No. 1 de Nuevo Casas Grandes (notaria1ncg.com)",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "node herramientas/vista-previa.mjs"
+  },
+  "dependencies": {
+    "@fontsource/gelasio": "5.3.1",
+    "astro": "6.4.8"
+  }
+}

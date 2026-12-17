@@ -1,0 +1,38 @@
+---
+import S from '../datos/sitio.json';
+import { principales, N } from '../lib/util.js';
+const F = S.contacto.form;
+const cfg = S.config.formulario;
+---
+<form class="form" id="form-contacto" novalidate
+  data-endpoint={cfg.endpoint} data-clave={cfg.access_key}
+  data-wa={N.telefonos.whatsapp_e164.replace(/\D/g, '')}
+  data-exito={F.exito} data-error={F.error} data-sin-servicio={F.sin_servicio}>
+  <h2>{S.contacto.form_titulo}</h2>
+  <p>{S.contacto.form_intro}</p>
+  <input type="hidden" name="subject" value="Mensaje desde notaria1ncg.com">
+  <input type="hidden" name="from_name" value="Sitio web Notaría 1">
+  <label>Nombre
+    <input type="text" name="nombre" autocomplete="name" required>
+  </label>
+  <p class="err" id="e-nombre" hidden>{F.validacion.nombre}</p>
+  <label>Teléfono (10 dígitos)
+    <input type="tel" name="telefono" autocomplete="tel-national" inputmode="numeric" required>
+  </label>
+  <p class="err" id="e-telefono" hidden>{F.validacion.telefono}</p>
+  <label>Tipo de trámite
+    <select name="tramite">
+      <option value="">Seleccione una opción</option>
+      {principales.map((s) => <option>{s.nombre}</option>)}
+      <option>Otro trámite</option>
+    </select>
+  </label>
+  <label>Mensaje
+    <textarea name="mensaje" rows="4"></textarea>
+  </label>
+  <label class="trampa" aria-hidden="true">No llenar este campo<input type="checkbox" name="botcheck" tabindex="-1"></label>
+  <label class="chk"><input type="checkbox" name="consentimiento" required><span>Acepto el <a href="/aviso-de-privacidad/">aviso de privacidad</a>.</span></label>
+  <p class="err" id="e-consentimiento" hidden>{F.validacion.consentimiento}</p>
+  <button class="btn" type="submit">Enviar mensaje</button>
+  <p class="aviso-form" role="status" hidden></p>
+</form>

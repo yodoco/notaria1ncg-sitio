@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import Icono from '../components/Icono.astro';
+import Horario from '../components/Horario.astro';
+import Mapa from '../components/Mapa.astro';
+import Formulario from '../components/Formulario.astro';
+import S from '../datos/sitio.json';
+import { N, wa, tel, correo, abs, ID_NOTARIA } from '../lib/util.js';
+
+const P = S.paginas.contacto;
+const C = S.contacto;
+const migas = [{ nombre: 'Inicio', ruta: '/' }, { nombre: 'Contacto', ruta: '/contacto/' }];
+const schema = [{ '@context': 'https://schema.org', '@type': 'ContactPage', name: 'Contacto', url: abs('/contacto/'), about: { '@id': ID_NOTARIA } }];
+---
+<Base titulo={P.titulo} descripcion={P.descripcion} schema={schema} migas={migas}>
+
+  <section class="tramite-hero" aria-labelledby="t-h"><div class="in">
+    <p class="eye">Notaría Pública No. 1 · Nuevo Casas Grandes</p>
+    <h1 id="t-h">{C.titulo}</h1>
+    <div class="filete" aria-hidden="true"></div>
+    <p class="lead">{C.intro}</p>
+  </div></section>
+
+  <section class="sec sup" aria-label="Formas de contacto" style="padding-top:0;background:none"><div class="in">
+    <div class="canales">
+      <div class="canal">
+        <span class="icono-t"><Icono n="whatsapp" /></span>
+        <h2>WhatsApp</h2>
+        <p>La forma más rápida de pedir requisitos, una cotización o su cita. {N.telefonos.whatsapp}</p>
+        <a class="btn wa" href={wa()} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="contacto"><Icono n="whatsapp" />Escribir por WhatsApp</a>
+      </div>
+      <div class="canal">
+        <span class="icono-t"><Icono n="telefono" /></span>
+        <h2>Teléfono</h2>
+        <p>{C.llamar_texto} {N.telefonos.fijo}</p>
+        <a class="btn" href={tel} data-evento="tel_click" data-ubicacion="contacto"><Icono n="telefono" />Llamar {N.telefonos.fijo}</a>
+      </div>
+      <div class="canal">
+        <span class="icono-t"><Icono n="correo" /></span>
+        <h2>Correo</h2>
+        <p>Para enviar información con calma o pedir la factura de sus gastos notariales. {N.correo}</p>
+        <a class="btn2" href={correo} data-evento="email_click" data-ubicacion="contacto"><Icono n="correo" />Escribir un correo</a>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec sup" aria-labelledby="t-visita"><div class="in g2">
+    <div class="col">
+      <h2 id="t-visita">{C.visita_titulo}</h2>
+      <address class="col" style="gap:12px">
+        <span class="dato"><Icono n="ubicacion" /><span>{N.direccion.calle}, {N.direccion.colonia}, C.P. {N.direccion.cp}, {N.direccion.ciudad}, {N.direccion.estado_abrev}</span></span>
+        <span class="dato"><Icono n="ruta" /><span>{N.referencias}</span></span>
+        <span class="dato"><Icono n="estacionamiento" /><span>{N.estacionamiento}</span></span>
+      </address>
+      <h3 style="font-size:22px;margin-top:8px">Horario de atención</h3>
+      <Horario />
+      <div class="acc">
+        <a class="btn" href={N.url_como_llegar} target="_blank" rel="noopener" data-evento="maps_click" data-ubicacion="contacto"><Icono n="ruta" />Cómo llegar</a>
+      </div>
+    </div>
+    <Mapa />
+  </div></section>
+
+  <section class="sec" aria-label="Formulario de contacto"><div class="in g2">
+    <div class="col">
+      <p class="eye">Formulario</p>
+      <h2 style="font-size:clamp(28px,3.6vw,44px)">¿Prefiere que le llamemos?</h2>
+      <p class="intro">Déjenos su nombre y teléfono, y cuéntenos qué trámite necesita. Le respondemos en horario de atención con la lista de documentos y una cotización.</p>
+      <p class="intro">{N.zona}</p>
+    </div>
+    <Formulario />
+  </div></section>
+
+</Base>

@@ -1,0 +1,344 @@
+{
+  "_nota": "Única fuente de datos y textos generales del sitio. Los trámites están en servicios.json. Después de cambiar algo: npm run build.",
+  "config": {
+    "url": "https://notaria1ncg.com",
+    "ga_id": "",
+    "formulario": {
+      "_nota": "Servicio de formularios (Web3Forms). Si access_key está vacío, el formulario abre WhatsApp con el mensaje escrito.",
+      "endpoint": "https://api.web3forms.com/submit",
+      "access_key": ""
+    }
+  },
+  "negocio": {
+    "nombre": "Notaría Pública No. 1",
+    "nombre_largo": "Notaría Pública No. 1 de Nuevo Casas Grandes",
+    "nombre_google": "Notaría Pública Número 1",
+    "notario": "Lic. Adrián Javier Contreras Sánchez",
+    "cargo": "Notario Público No. 1 del Distrito Judicial Galeana",
+    "residencia": "Nuevo Casas Grandes, Chihuahua",
+    "direccion": {
+      "calle": "Av. Benito Juárez 1601-C",
+      "colonia": "Col. Centro",
+      "cp": "31700",
+      "ciudad": "Nuevo Casas Grandes",
+      "estado": "Chihuahua",
+      "estado_abrev": "Chih.",
+      "pais": "MX"
+    },
+    "geo": {
+      "lat": 30.42406,
+      "lng": -107.91506
+    },
+    "referencias": "A 2 minutos del centro de la ciudad, cerca del Centro de Atención Telcel y frente a Friends.",
+    "estacionamiento": "Estacionamiento propio para clientes de la notaría.",
+    "telefonos": {
+      "whatsapp": "636 699 9500",
+      "whatsapp_e164": "+526366999500",
+      "fijo": "636 688 1930",
+      "fijo_e164": "+526366881930"
+    },
+    "correo": "recepcionista@notaria1ncg.com",
+    "horario": [
+      {
+        "dias": "Lunes a viernes",
+        "texto": "9:00 a 14:00 y 15:30 a 18:00"
+      },
+      {
+        "dias": "Sábado y domingo",
+        "texto": "Cerrado"
+      }
+    ],
+    "horario_schema": [
+      {
+        "dias": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "abre": "09:00",
+        "cierra": "14:00"
+      },
+      {
+        "dias": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "abre": "15:30",
+        "cierra": "18:00"
+      }
+    ],
+    "horario_nota": "Mismo horario todo el año.",
+    "areas_atendidas": [
+      "Nuevo Casas Grandes",
+      "Casas Grandes",
+      "Janos"
+    ],
+    "zona": "Atendemos a Nuevo Casas Grandes, Casas Grandes, Janos y la región.",
+    "formas_pago": [
+      "Visa",
+      "Mastercard",
+      "SPEI",
+      "Efectivo"
+    ],
+    "mapa_iframe": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3440.42598122802!2d-107.91730132065429!3d30.424024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86dcad5d0abd7c83%3A0xb2450f70456284!2zTm90YXLDrWEgUMO6YmxpY2EgTsO6bWVybyAx!5e0!3m2!1ses!2smx!4v1796965286511!5m2!1ses!2smx",
+    "url_como_llegar": "https://maps.app.goo.gl/pp5rDaWgiGHq8TeD7"
+  },
+  "whatsapp": {
+    "general": "Hola, quiero agendar una cita para un trámite.",
+    "servicio": "Hola, quiero hacer mi trámite de {servicio}. ¿Me envían los requisitos y una cotización?",
+    "consulta": "Hola, quiero información sobre {servicio}."
+  },
+  "paginas": {
+    "inicio": {
+      "titulo": "Notaría Pública No. 1 en Nuevo Casas Grandes | Escrituras",
+      "descripcion": "Notaría Pública No. 1 en Nuevo Casas Grandes, Chih. Escrituras, donaciones, testamentos, poderes y cartas permiso. Consulte requisitos y agende por WhatsApp."
+    },
+    "servicios": {
+      "titulo": "Servicios notariales en Nuevo Casas Grandes | Notaría 1",
+      "descripcion": "Todos los trámites de la Notaría Pública No. 1 de Nuevo Casas Grandes: escrituras, herencias, testamentos, poderes, cartas y empresas. Pregunte por WhatsApp."
+    },
+    "contacto": {
+      "titulo": "Contacto y horario | Notaría Pública No. 1 en NCG",
+      "descripcion": "Escriba, llame o visite la Notaría Pública No. 1 en Av. Benito Juárez 1601-C, Nuevo Casas Grandes. Horario, mapa, WhatsApp y formulario de contacto."
+    },
+    "aviso": {
+      "titulo": "Aviso de privacidad | Notaría Pública No. 1",
+      "descripcion": "Aviso de privacidad del sitio web de la Notaría Pública No. 1 de Nuevo Casas Grandes: qué datos recabamos, para qué los usamos y cómo ejercer sus derechos."
+    }
+  },
+  "inicio": {
+    "hero": {
+      "h1": "Notaría Pública No. 1 en Nuevo Casas Grandes",
+      "lema": "Su patrimonio, en orden.",
+      "texto": "Lic. Adrián Javier Contreras Sánchez, Notario Público No. 1. Antes de su cita le decimos qué documentos necesita, para que su trámite salga a la primera.",
+      "foto": {
+        "src": "/fotos/fachada.webp",
+        "ancho": 1366,
+        "alto": 683,
+        "alt": "Fachada de la Notaría Pública No. 1 en Av. Benito Juárez 1601-C, Nuevo Casas Grandes, con el letrero «Notaría Pública Uno»"
+      }
+    },
+    "notaria": {
+      "eyebrow": "La notaría",
+      "titulo": "Certeza jurídica para las familias y los negocios de la región",
+      "parrafos": [
+        "La Notaría Pública No. 1 del Distrito Judicial Galeana tiene su oficina en Nuevo Casas Grandes y atiende a personas, familias y empresas de Nuevo Casas Grandes, Casas Grandes, Janos y la región. Aquí se escrituran compraventas y donaciones de casas y terrenos, se adjudican herencias, se otorgan testamentos y poderes, y se hacen constar hechos y declaraciones que usted necesita acreditar ante otras autoridades o instituciones.",
+        "Nuestra forma de trabajar es sencilla: antes de su cita le decimos qué documentos necesita y revisamos que estén completos, para que el día de la firma no haya sorpresas. Si algún papel hay que pedirlo a otra oficina, como catastro, Desarrollo Urbano, la JMAS o el Registro Civil, se lo explicamos con tiempo y le decimos qué pedir exactamente.",
+        "Antes de firmar le leemos y explicamos el documento con calma, para que sepa qué está firmando y qué efectos tiene. Cuando el trámite lo requiere, nosotros mismos lo inscribimos en el Registro Público de la Propiedad y le avisamos cuando su escritura está lista para recogerse."
+      ],
+      "al_frente": "Al frente de la notaría: Lic. Adrián Javier Contreras Sánchez, Notario Público No. 1 del Distrito Judicial Galeana, con residencia en Nuevo Casas Grandes.",
+      "foto": {
+        "src": "/fotos/recepcion.webp",
+        "ancho": 1260,
+        "alto": 840,
+        "alt": "Recepción de la Notaría Pública No. 1 en Nuevo Casas Grandes, con el logotipo en dorado sobre el muro azul"
+      },
+      "pasos_titulo": "Así funciona",
+      "pasos": [
+        {
+          "titulo": "Cuéntenos su trámite",
+          "texto": "Escríbanos por WhatsApp, llámenos o envíenos un correo. Con unos cuantos datos le decimos qué necesita y cuánto le costará."
+        },
+        {
+          "titulo": "Reúna sus documentos",
+          "texto": "Le enviamos la lista para su caso. Si tiene dudas sobre algún documento, le orientamos sobre dónde pedirlo."
+        },
+        {
+          "titulo": "Firme en su cita",
+          "texto": "Revisamos el expediente, le explicamos el documento antes de firmar y, cuando corresponde, lo inscribimos en el Registro Público."
+        }
+      ]
+    },
+    "notario": {
+      "eyebrow": "Por qué acudir a un notario",
+      "titulo": "¿Qué hace un notario?",
+      "texto": "Un notario es un licenciado en Derecho al que el Estado otorga fe pública mediante una patente. Lo que hace constar en una escritura queda con validez legal y se conserva en su protocolo, del que puede expedir copias certificadas cuando usted las necesite.",
+      "texto2": "Su labor no es solo firmar y sellar: el notario escucha lo que usted quiere hacer, revisa que sea posible conforme a la ley, le propone la forma jurídica adecuada y la redacta con precisión. Su asesoría es imparcial, porque no representa a una sola de las partes: cuida que el acto sea justo y válido para todos los que intervienen.",
+      "cita": "El notario actúa de manera preventiva: da seguridad jurídica antes de que ocurran conflictos.",
+      "razones_titulo": "Por qué importa en una comunidad",
+      "razones": [
+        {
+          "titulo": "Previene conflictos",
+          "texto": "Un testamento o una escritura bien hechos evitan pleitos entre familias y vecinos, y juicios largos y costosos."
+        },
+        {
+          "titulo": "Es imparcial",
+          "texto": "Asesora por igual a todas las partes de un trato, para que el acuerdo sea claro y justo para todos."
+        },
+        {
+          "titulo": "Protege el patrimonio de las familias",
+          "texto": "Da certeza a la propiedad de la casa, el terreno o el negocio, y a que pasen a las manos que usted decida."
+        },
+        {
+          "titulo": "Da certeza a la economía local",
+          "texto": "Con propiedades y empresas en regla, la gente puede vender, comprar, heredar u obtener un crédito con seguridad."
+        }
+      ],
+      "fuente": "Ley del Notariado del Estado de Chihuahua, arts. 2, 7 fr. IV y 37."
+    },
+    "servicios": {
+      "eyebrow": "Servicios",
+      "titulo": "Los trámites que más nos solicitan",
+      "intro": "Cada trámite tiene su página con la lista de documentos, los pasos y las preguntas más frecuentes. Si el suyo no aparece aquí, revise la lista completa o pregúntenos por WhatsApp."
+    },
+    "preparacion": {
+      "eyebrow": "Antes de su cita",
+      "titulo": "Cómo prepararse para su cita",
+      "intro": "Cada trámite pide documentos distintos, pero estos consejos le ahorran vueltas en casi todos los casos:",
+      "puntos": [
+        {
+          "titulo": "Identificación vigente",
+          "texto": "Credencial para votar o pasaporte mexicano, sin vencer, de cada persona que va a firmar."
+        },
+        {
+          "titulo": "Nombres iguales en todo",
+          "texto": "Revise que su nombre esté escrito igual en su identificación, sus actas y la escritura anterior. Si hay diferencias, díganos antes de la cita."
+        },
+        {
+          "titulo": "Constancia de situación fiscal",
+          "texto": "Con el código postal correcto, para emitir las facturas de sus gastos notariales. Si no la tiene, puede descargarla en el portal del SAT."
+        },
+        {
+          "titulo": "Documentos recientes",
+          "texto": "El plano y el avalúo de catastro deben tener menos de un año; el acta de nacimiento de un menor, menos de seis meses; el comprobante de domicilio, menos de tres meses."
+        },
+        {
+          "titulo": "Testigos, cuando se piden",
+          "texto": "Para testamentos y cartas testimoniales, los testigos no pueden ser familiares y deben traer su identificación."
+        },
+        {
+          "titulo": "Su estado civil",
+          "texto": "Si está casado, traiga su acta de matrimonio y díganos su régimen: sociedad conyugal o separación de bienes."
+        }
+      ]
+    },
+    "glosario": {
+      "eyebrow": "Glosario",
+      "titulo": "Palabras que verá en su trámite",
+      "intro": "En una notaría se usan términos que no son de todos los días. Estos son los más comunes, explicados en pocas palabras:",
+      "terminos": [
+        {
+          "t": "Fe pública",
+          "d": "Facultad que el Estado otorga al notario para dar autenticidad y forma legal a los actos y hechos que pasan ante él. Lo que el notario hace constar se tiene por cierto."
+        },
+        {
+          "t": "Escritura pública",
+          "d": "Documento original que el notario asienta en su protocolo para hacer constar un acto jurídico, como una compraventa, una donación, un poder o un testamento."
+        },
+        {
+          "t": "Acta notarial",
+          "d": "Documento en el que el notario hace constar hechos que presencia o que le declaran, como una fe de hechos."
+        },
+        {
+          "t": "Protocolo",
+          "d": "Libros en los que el notario asienta las escrituras y actas que autoriza. Se conservan en la notaría y después pasan al Archivo General de Notarías."
+        },
+        {
+          "t": "Testimonio",
+          "d": "Copia certificada de la escritura que se le entrega a usted. Es el documento que guarda y presenta cuando se lo piden."
+        },
+        {
+          "t": "Registro Público de la Propiedad",
+          "d": "Oficina del gobierno del estado donde se inscriben las escrituras de inmuebles, para que la propiedad quede firme frente a cualquier persona."
+        },
+        {
+          "t": "Plano y avalúo catastrales",
+          "d": "Documentos autorizados por catastro con las medidas, la construcción y el valor del inmueble. Sirven para describirlo en la escritura y para calcular los impuestos."
+        },
+        {
+          "t": "Constancias de zonificación y de número oficial",
+          "d": "Documentos de Desarrollo Urbano del municipio: la primera indica el uso de suelo del inmueble; la segunda, el número que le corresponde en la calle."
+        },
+        {
+          "t": "Constancia de situación fiscal",
+          "d": "Documento del SAT con su RFC, su régimen y su código postal fiscal. Con ella se emiten las facturas de sus gastos notariales."
+        },
+        {
+          "t": "Régimen matrimonial",
+          "d": "Forma en que un matrimonio maneja sus bienes: sociedad conyugal, en la que los bienes adquiridos durante el matrimonio son de los dos, o separación de bienes, en la que cada quien conserva los suyos. De él depende quién debe firmar una venta o una donación."
+        }
+      ]
+    },
+    "ubicacion": {
+      "eyebrow": "Ubicación",
+      "titulo": "Cómo llegar a la notaría",
+      "texto": "Estamos en Av. Benito Juárez 1601-C, en la Col. Centro de Nuevo Casas Grandes: a 2 minutos del centro de la ciudad, cerca del Centro de Atención Telcel y frente a Friends. Contamos con estacionamiento propio para los clientes de la notaría, así que no tiene que buscar lugar en la calle.",
+      "texto2": "Le recomendamos llegar unos minutos antes de su cita, con sus documentos originales y su identificación. Si viene acompañado de testigos, pídales que lleguen a la misma hora. Si viene de Casas Grandes, Janos u otra localidad de la región, agende su cita con anticipación para que su expediente esté listo cuando llegue."
+    },
+    "preguntas": {
+      "eyebrow": "Preguntas generales",
+      "titulo": "Lo que más nos preguntan",
+      "lista": [
+        {
+          "p": "¿Cuánto cuesta un trámite?",
+          "r": "Depende del trámite. En Chihuahua los honorarios de los notarios se rigen por un arancel oficial y, en el caso de inmuebles, también influyen el valor de la operación y los impuestos que correspondan. Escríbanos por WhatsApp con los datos de su caso y le enviamos una cotización sin compromiso."
+        },
+        {
+          "p": "¿Qué formas de pago aceptan?",
+          "r": "Aceptamos tarjetas Visa y Mastercard, transferencia SPEI y efectivo. En las compraventas de inmuebles, la ley limita los pagos en efectivo; le explicamos cómo pagar en su caso."
+        },
+        {
+          "p": "¿Me dan factura?",
+          "r": "Sí. Para emitir la factura de sus gastos notariales le pedimos su constancia de situación fiscal con el código postal correcto. Si no la tiene, puede descargarla en el portal del SAT."
+        },
+        {
+          "p": "¿Necesito cita para ir a la notaría?",
+          "r": "Le recomendamos agendar cita: así le atendemos a su hora, sin esperas, y con su expediente ya revisado. Puede pedirla por WhatsApp, por teléfono o con el formulario de contacto."
+        },
+        {
+          "p": "¿Qué documentos debo llevar para cualquier trámite?",
+          "r": "Por lo general, identificación oficial vigente, comprobante de domicilio, CURP y constancia de situación fiscal. Según el trámite se piden documentos adicionales, como la escritura anterior, actas del Registro Civil o comprobantes de pago. En la página de cada servicio encontrará su lista."
+        },
+        {
+          "p": "¿Cuál es la diferencia entre un notario y un juez?",
+          "r": "El notario actúa de manera preventiva: da seguridad jurídica antes de que ocurran conflictos. El juez, en cambio, resuelve los conflictos cuando ya se presentaron."
+        },
+        {
+          "p": "¿Cuál es la diferencia entre una escritura y un contrato privado?",
+          "r": "El contrato privado solo vale entre quienes lo firman: no tiene fe pública ni produce los mismos efectos frente a otras personas. La escritura la autoriza el notario, tiene plena validez legal y probatoria, y se inscribe en los registros públicos cuando es necesario. Por eso la notaría no elabora contratos privados."
+        },
+        {
+          "p": "¿Qué pasa si pierdo una escritura?",
+          "r": "Puede pedir una copia certificada, que tiene la misma validez legal que el original. El notario conserva en su protocolo los originales de las escrituras durante cinco años y puede expedirla; si pasaron más de cinco años, el original se solicita al Archivo General de Notarías."
+        },
+        {
+          "p": "¿Cuántos años tiene validez una escritura?",
+          "r": "Una escritura pública no pierde validez con el paso del tiempo: conserva plena fuerza jurídica mientras no sea modificada o cancelada conforme a la ley."
+        }
+      ]
+    },
+    "cierre": {
+      "titulo": "¿Listo para empezar su trámite?",
+      "texto": "Escríbanos por WhatsApp. Le decimos qué documentos necesita y le damos una cotización de su caso."
+    }
+  },
+  "contacto": {
+    "titulo": "Contacto",
+    "intro": "Por WhatsApp le respondemos más rápido. También puede llamarnos, escribirnos un correo o visitarnos en horario de atención.",
+    "form_titulo": "Envíenos un mensaje",
+    "form_intro": "Le responderemos en horario de atención. Por favor no incluya documentos ni datos sensibles en el mensaje.",
+    "form": {
+      "exito": "Gracias. Recibimos su mensaje y le responderemos en horario de atención.",
+      "error": "No pudimos enviar su mensaje. Escríbanos por WhatsApp al 636 699 9500.",
+      "sin_servicio": "Abrimos WhatsApp con su mensaje. Solo tiene que enviarlo.",
+      "validacion": {
+        "nombre": "Escriba su nombre.",
+        "telefono": "Escriba un teléfono de 10 dígitos.",
+        "consentimiento": "Para enviar, acepte el aviso de privacidad."
+      }
+    },
+    "visita_titulo": "Visítenos",
+    "llamar_texto": "Para dudas rápidas o para confirmar su cita, llámenos en horario de atención."
+  },
+  "pendientes": [
+    "Visto bueno del notario a todos los textos, en especial a las respuestas de las 40 preguntas frecuentes de los trámites (texto legal).",
+    "Confirmar qué servicios del catálogo sí ofrece la notaría.",
+    "Confirmar los municipios de la frase de zona que atiende.",
+    "Clave del formulario (Web3Forms) e ID de Google Analytics 4."
+  ]
+}
