@@ -9,7 +9,7 @@ Diseño aprobado: **C · Nocturna** con **paleta 2 · Institucional sobria**. Si
 | Ruta | Contenido |
 | --- | --- |
 | `/` | Inicio: la notaría, qué hace un notario, 8 trámites, cómo prepararse, glosario, ubicación, preguntas generales |
-| `/servicios/` | Catálogo completo: 8 trámites principales y 16 servicios más |
+| `/servicios/` | Catálogo completo: 8 trámites principales y los demás servicios, por grupo |
 | `/servicios/<trámite>/` | 8 páginas: qué es, cuándo se necesita, documentos (imprimibles), pasos, 5 preguntas frecuentes |
 | `/contacto/` | WhatsApp, teléfono, correo, mapa, horario y formulario |
 | `/aviso-de-privacidad/` | Aviso de privacidad |

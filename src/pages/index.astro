@@ -31,7 +31,7 @@ const schema = [schemaNotaria(), schemaSitio(), schemaFAQ(I.preguntas.lista)];
   <section class="sec sup" aria-labelledby="t-notaria"><div class="in">
     <div class="g2">
       <div class="col">
-        <p class="eye">{I.notaria.eyebrow}</p>
+        {I.notaria.eyebrow && <p class="eye">{I.notaria.eyebrow}</p>}
         <h2 id="t-notaria">{I.notaria.titulo}</h2>
         <div class="prosa">{I.notaria.parrafos.map((p) => <p>{p}</p>)}</div>
         <p class="al-frente">{I.notaria.al_frente}</p>

@@ -1,16 +1,14 @@
 {
   "_nota": "Catálogo de servicios. Los 8 de 'principales' tienen página propia en /servicios/<slug>/. Sin precios: cada página invita a cotizar por WhatsApp.",
-
   "nota_requisitos": "Los requisitos pueden variar según cada caso; le confirmamos la lista completa antes de su cita.",
-
   "principales": [
     {
-      "slug": "compraventa-casa-terreno",
-      "frase": "la compraventa de casa o terreno",
-      "nombre": "Compraventa de casa o terreno",
+      "slug": "compraventa-de-inmuebles",
+      "frase": "la compraventa de inmuebles",
+      "nombre": "Compraventa de inmuebles",
       "icono": "casa",
       "corto": "Escrituración de casas, locales y terrenos para que la propiedad quede a nombre de quien compra, con plena validez legal.",
-      "titulo_seo": "Compraventa de casa o terreno en Nuevo Casas Grandes",
+      "titulo_seo": "Compraventa de inmuebles en Nuevo Casas Grandes",
       "descripcion_seo": "Requisitos para escriturar la compraventa de una casa, local o terreno en Nuevo Casas Grandes: documentos, pasos y dudas frecuentes. Cotice por WhatsApp.",
       "lead": "Escrituramos la compraventa de casas, locales y terrenos para que la propiedad pase a nombre de quien compra, con plena validez legal e inscrita en el Registro Público de la Propiedad.",
       "que_es": [
@@ -38,29 +36,47 @@
         "Comprobante de domicilio no mayor a 3 meses, solo si su domicilio no coincide con el de su identificación."
       ],
       "pasos": [
-        "Escríbanos con los datos del inmueble y de las partes; le enviamos la lista de documentos y una cotización.",
-        "Reúna los documentos. Revisamos la escritura anterior, el plano, el avalúo y los pagos.",
-        "Calculamos los impuestos de la operación y se los informamos antes de firmar.",
+        "Díganos qué trámite necesita y envíenos el avalúo, el plano y la escritura anterior: con eso preparamos su cotización, que incluye impuestos y honorarios.",
+        "Le enviamos la cotización y, si está de acuerdo, reunimos todos los documentos.",
+        "Agendamos la cita para la firma.",
         "Firma de la escritura en la notaría, con identificación vigente de quien vende y de quien compra.",
         "Inscribimos la escritura en el Registro Público de la Propiedad y le avisamos cuando está lista."
       ],
       "preguntas": [
-        { "p": "¿Qué pasa si compro un inmueble sin escrituras?", "r": "Quien compra no adquiere legalmente la propiedad y corre el riesgo de perder su inversión. Solo la escritura pública inscrita en el Registro Público garantiza la transmisión de la propiedad con plena validez." },
-        { "p": "¿Qué impuestos se pagan en una compraventa?", "r": "Quien vende paga el impuesto sobre la renta por la venta. Si vende su casa habitación y no ha exentado otra venta en los últimos 3 años, puede exentar hasta 700,000 UDIS, comprobando el domicilio con documentos a su nombre o de su cónyuge, padres o hijos (credencial para votar, estado de cuenta o recibo de luz). Quien compra paga el impuesto municipal de traslación de dominio. En la venta de un local comercial se paga IVA sobre el valor de la construcción. Le decimos los montos de su caso antes de firmar." },
-        { "p": "¿Se puede pagar en efectivo?", "r": "Sí, pero la ley pone un tope a los pagos en efectivo en la compraventa de inmuebles. Lo que pase de ese tope debe pagarse por transferencia o cheque, y en la escritura se anota cómo se pagó. Le confirmamos el tope vigente al revisar su caso." },
-        { "p": "¿Qué pasa si quien vende está casado?", "r": "Si está casado por sociedad conyugal, el inmueble puede pertenecer a los dos y normalmente el cónyuge también debe firmar la escritura. Por eso pedimos el acta de matrimonio: con ella revisamos quién debe comparecer." },
-        { "p": "¿Cuánto tarda la escrituración?", "r": "Depende de cada operación: hay que reunir documentos, obtener constancias y pagar impuestos, por lo que puede tardar días o semanas. Si nos envía los documentos completos desde el principio, el trámite avanza mucho más rápido." }
+        {
+          "p": "¿Qué pasa si compro un inmueble sin escrituras?",
+          "r": "Quien compra no adquiere legalmente la propiedad y corre el riesgo de perder su inversión. Solo la escritura pública inscrita en el Registro Público garantiza la transmisión de la propiedad con plena validez."
+        },
+        {
+          "p": "¿Qué impuestos se pagan en una compraventa?",
+          "r": "Quien vende paga el impuesto sobre la renta por la venta. Si vende su casa habitación y no ha exentado otra venta en los últimos 3 años, puede exentar hasta 700,000 UDIS, comprobando el domicilio con documentos a su nombre o de su cónyuge, padres o hijos (credencial para votar, estado de cuenta o recibo de luz). Quien compra paga el impuesto municipal de traslación de dominio. En la venta de un local comercial se paga IVA sobre el valor de la construcción. Le decimos los montos de su caso antes de firmar."
+        },
+        {
+          "p": "¿Se puede pagar en efectivo?",
+          "r": "Sí, pero la ley pone un tope a los pagos en efectivo en la compraventa de inmuebles. Lo que pase de ese tope debe pagarse por transferencia o cheque, y en la escritura se anota cómo se pagó. Le confirmamos el tope vigente al revisar su caso."
+        },
+        {
+          "p": "¿Qué pasa si quien vende está casado?",
+          "r": "Si está casado por sociedad conyugal, el inmueble puede pertenecer a los dos y normalmente el cónyuge también debe firmar la escritura. Por eso pedimos el acta de matrimonio: con ella revisamos quién debe comparecer."
+        },
+        {
+          "p": "¿Cuánto tarda la escrituración?",
+          "r": "Depende de cada operación: hay que reunir documentos, obtener constancias y pagar impuestos, por lo que puede tardar días o semanas. Si nos envía los documentos completos desde el principio, el trámite avanza mucho más rápido."
+        }
       ],
-      "relacionados": ["donacion-de-inmuebles", "adjudicacion-por-herencia", "poder-notarial"]
+      "relacionados": [
+        "donacion-de-inmuebles",
+        "adjudicacion-por-herencia",
+        "poder-notarial"
+      ]
     },
-
     {
       "slug": "donacion-de-inmuebles",
-      "frase": "la donación de casa o terreno",
-      "nombre": "Donación de casa o terreno",
+      "frase": "la donación de inmuebles",
+      "nombre": "Donación de inmuebles",
       "icono": "regalo",
-      "corto": "Transmita en vida una casa o un terreno a sus hijos, a su cónyuge o a la persona que usted decida.",
-      "titulo_seo": "Donación de casa o terreno en Nuevo Casas Grandes",
+      "corto": "Transmita gratuitamente una casa o un terreno a sus hijos, a su cónyuge o a la persona que usted decida.",
+      "titulo_seo": "Donación de inmuebles en Nuevo Casas Grandes",
       "descripcion_seo": "Requisitos para donar una casa o un terreno ante notario en Nuevo Casas Grandes: documentos, impuestos, pasos y preguntas frecuentes. Cotice por WhatsApp.",
       "lead": "Formalizamos la donación de casas, locales y terrenos para que usted transmita en vida un inmueble a sus hijos, a su cónyuge o a quien decida, con escritura inscrita en el Registro Público de la Propiedad.",
       "que_es": [
@@ -86,28 +102,46 @@
         "Constancia de situación fiscal con el código postal correcto, para las facturas de los gastos notariales."
       ],
       "pasos": [
-        "Escríbanos con los datos del inmueble, de quien dona y de quien recibe; le enviamos la lista de documentos y una cotización.",
-        "Revisamos los documentos y el parentesco entre las partes, que define si la donación paga impuesto.",
-        "Le explicamos las opciones, como reservarse el derecho de seguir viviendo en el inmueble.",
+        "Díganos qué trámite necesita y envíenos el avalúo, el plano y la escritura anterior: con eso preparamos su cotización, que incluye impuestos y honorarios.",
+        "Le enviamos la cotización y, si está de acuerdo, reunimos todos los documentos, incluidas las actas que acreditan el parentesco.",
+        "Agendamos la cita para la firma.",
         "Firma de la escritura en la notaría, con quien dona y quien recibe.",
         "Inscribimos la escritura en el Registro Público de la Propiedad y le avisamos cuando está lista."
       ],
       "preguntas": [
-        { "p": "¿Se paga impuesto por recibir una donación?", "r": "Las donaciones entre padres e hijos, abuelos y nietos, y entre esposos están exentas del impuesto sobre la renta por adquisición. Si la donación es entre otras personas, por ejemplo entre hermanos o de tíos a sobrinos, quien recibe sí paga ese impuesto, calculado sobre el valor del avalúo. Le decimos el monto de su caso antes de firmar." },
-        { "p": "¿Por qué piden actas de nacimiento o de matrimonio?", "r": "Porque con ellas se comprueba el parentesco o el matrimonio entre quien dona y quien recibe, que es lo que permite aplicar la exención del impuesto." },
-        { "p": "¿Puedo donar mi casa y seguir viviendo en ella?", "r": "Sí. Puede reservarse el usufructo: la propiedad pasa a quien recibe, pero usted conserva el derecho de habitarla o usarla mientras viva. Se establece en la misma escritura de donación." },
-        { "p": "¿Me conviene donar en vida o hacer testamento?", "r": "Depende de lo que usted busque. Con la donación, el inmueble pasa a nombre de quien lo recibe desde que se firma la escritura. Con el testamento, usted conserva sus bienes, decide a quién le tocarán después de su fallecimiento y puede cambiar esa decisión cuando quiera. En la asesoría le explicamos las ventajas de cada opción para su caso." },
-        { "p": "¿Se puede deshacer una donación?", "r": "Una vez firmada y aceptada, la donación solo puede revocarse en los casos que señala la ley, por ejemplo por ingratitud de quien la recibió. Por eso conviene pensarla bien y resolver todas sus dudas antes de firmar." }
+        {
+          "p": "¿Se paga impuesto por recibir una donación?",
+          "r": "Las donaciones entre padres e hijos, abuelos y nietos, y entre esposos están exentas del impuesto sobre la renta por adquisición. Si la donación es entre otras personas, por ejemplo entre hermanos o de tíos a sobrinos, quien recibe sí paga ese impuesto, calculado sobre el valor del avalúo. Le decimos el monto de su caso antes de firmar."
+        },
+        {
+          "p": "¿Por qué piden actas de nacimiento o de matrimonio?",
+          "r": "Porque con ellas se comprueba el parentesco o el matrimonio entre quien dona y quien recibe, que es lo que permite aplicar la exención del impuesto."
+        },
+        {
+          "p": "¿Puedo donar mi casa y seguir viviendo en ella?",
+          "r": "Sí. Puede reservarse el usufructo: la propiedad pasa a quien recibe, pero usted conserva el derecho de habitarla o usarla mientras viva. Se establece en la misma escritura de donación."
+        },
+        {
+          "p": "¿Me conviene donar en vida o hacer testamento?",
+          "r": "Depende de lo que usted busque. Con la donación, el inmueble pasa a nombre de quien lo recibe desde que se firma la escritura. Con el testamento, usted conserva sus bienes, decide a quién le tocarán después de su fallecimiento y puede cambiar esa decisión cuando quiera. En la asesoría le explicamos las ventajas de cada opción para su caso."
+        },
+        {
+          "p": "¿Se puede deshacer una donación?",
+          "r": "Una vez firmada y aceptada, la donación solo puede revocarse en los casos que señala la ley, por ejemplo por ingratitud de quien la recibió. Por eso conviene pensarla bien y resolver todas sus dudas antes de firmar."
+        }
       ],
-      "relacionados": ["testamento", "compraventa-casa-terreno", "adjudicacion-por-herencia"]
+      "relacionados": [
+        "testamento",
+        "compraventa-de-inmuebles",
+        "adjudicacion-por-herencia"
+      ]
     },
-
     {
       "slug": "adjudicacion-por-herencia",
       "frase": "la adjudicación por herencia",
       "nombre": "Adjudicación por herencia",
       "icono": "herencia",
-      "corto": "Ponga a nombre del heredero el inmueble de una herencia, ya sea que la sucesión se haya tramitado ante juez o ante notario.",
+      "corto": "Formalice a favor del heredero el inmueble de una herencia, ya sea que la sucesión se haya tramitado ante juez o ante notario.",
       "titulo_seo": "Adjudicación por herencia en Nuevo Casas Grandes",
       "descripcion_seo": "Cómo poner a nombre del heredero una casa o un terreno heredado en Nuevo Casas Grandes: requisitos, sucesión ante notario y preguntas frecuentes.",
       "lead": "Escrituramos la adjudicación de inmuebles heredados para que la casa o el terreno quede a nombre del heredero, y pueda usarlo, venderlo o heredarlo con todo en orden.",
@@ -134,28 +168,46 @@
         "Constancia de situación fiscal con el código postal correcto, para las facturas de los gastos notariales."
       ],
       "pasos": [
-        "Escríbanos y cuéntenos si la sucesión ya se tramitó (ante juez o notario) o si va a iniciarla; le enviamos la lista de documentos y una cotización.",
-        "Si la sucesión se tramita en la notaría, se firma la primera escritura: los herederos aceptan la herencia y el albacea acepta el cargo.",
-        "Se hace el inventario y el avalúo de los bienes.",
-        "Firma de la escritura de adjudicación, con el heredero y el albacea.",
+        "Díganos si la sucesión ya se tramitó (ante juez o notario) o si va a iniciarla, y envíenos el avalúo, el plano y la escritura anterior: con eso preparamos su cotización, que incluye impuestos y honorarios.",
+        "Le enviamos la cotización y, si está de acuerdo, reunimos todos los documentos.",
+        "Si la sucesión se tramita en la notaría, se firma la primera escritura: los herederos aceptan la herencia y el albacea acepta el cargo; después se hacen el inventario y el avalúo de los bienes.",
+        "Agendamos la cita y se firma la escritura de adjudicación, con el heredero y el albacea.",
         "Inscribimos la escritura en el Registro Público de la Propiedad y le avisamos cuando está lista."
       ],
       "preguntas": [
-        { "p": "¿Qué se necesita para tramitar la sucesión ante notario?", "r": "Que no haya conflicto entre los herederos, que todos sean mayores de edad y que todos los herederos y el albacea acudan a la notaría o envíen un poder notarial. Si alguno de los herederos es una persona con discapacidad, el procedimiento debe tramitarse ante un juez." },
-        { "p": "¿Cómo se lleva a cabo la sucesión ante notario?", "r": "En dos escrituras. En la primera se presenta el acta de defunción, los herederos aceptan o rechazan la herencia y el albacea acepta el cargo. En la segunda se enlistan y valúan los bienes, se adjudican a los herederos y la escritura se inscribe en el Registro Público." },
-        { "p": "¿Qué pasa si la persona murió sin testamento?", "r": "Se abre una sucesión intestamentaria, en la que la ley determina quiénes son los herederos según un orden establecido. Si no hay controversia entre ellos, también puede tramitarse ante notario." },
-        { "p": "¿Qué es un albacea y puede ser también heredero?", "r": "El albacea es la persona que administra temporalmente los bienes de la herencia y se encarga de cumplir lo dispuesto en el testamento, sin poder modificar las instrucciones del testador. Sí, la ley permite que el albacea también sea heredero." },
-        { "p": "¿Qué pasa si un heredero no acepta la herencia?", "r": "El heredero puede renunciar a la herencia. En ese caso, la parte que le correspondía se reparte entre los demás herederos o como disponga la ley. El propio testamento puede señalar a quién le tocaría esa parte." }
+        {
+          "p": "¿Qué se necesita para tramitar la sucesión ante notario?",
+          "r": "Que no haya conflicto entre los herederos, que todos sean mayores de edad y que todos los herederos y el albacea acudan a la notaría o envíen un poder notarial. Si alguno de los herederos es una persona con discapacidad, el procedimiento debe tramitarse ante un juez."
+        },
+        {
+          "p": "¿Cómo se lleva a cabo la sucesión ante notario?",
+          "r": "En dos escrituras. En la primera se presenta el acta de defunción, los herederos aceptan o rechazan la herencia y el albacea acepta el cargo. En la segunda se enlistan y valúan los bienes, se adjudican a los herederos y la escritura se inscribe en el Registro Público."
+        },
+        {
+          "p": "¿Qué pasa si la persona murió sin testamento?",
+          "r": "Se abre una sucesión intestamentaria, en la que la ley determina quiénes son los herederos según un orden establecido. Si no hay controversia entre ellos, también puede tramitarse ante notario."
+        },
+        {
+          "p": "¿Qué es un albacea y puede ser también heredero?",
+          "r": "El albacea es la persona que administra temporalmente los bienes de la herencia y se encarga de cumplir lo dispuesto en el testamento, sin poder modificar las instrucciones del testador. Sí, la ley permite que el albacea también sea heredero."
+        },
+        {
+          "p": "¿Qué pasa si un heredero no acepta la herencia?",
+          "r": "El heredero puede renunciar a la herencia. En ese caso, la parte que le correspondía se reparte entre los demás herederos o como disponga la ley. El propio testamento puede señalar a quién le tocaría esa parte."
+        }
       ],
-      "relacionados": ["testamento", "donacion-de-inmuebles", "poder-notarial"]
+      "relacionados": [
+        "testamento",
+        "donacion-de-inmuebles",
+        "poder-notarial"
+      ]
     },
-
     {
       "slug": "testamento",
       "frase": "el testamento",
       "nombre": "Testamento",
       "icono": "testamento",
-      "corto": "Decida a quién le tocarán sus bienes y, si tiene hijos menores, quién los cuidaría. Puede cambiarlo cuando quiera.",
+      "corto": "Determine quiénes heredarán sus bienes y, en caso de tener hijos menores, designe, cuando proceda, un tutor testamentario. Podrá modificarlo o revocarlo en cualquier momento.",
       "titulo_seo": "Testamento ante notario en Nuevo Casas Grandes",
       "descripcion_seo": "Haga su testamento ante notario en Nuevo Casas Grandes: qué datos necesita, testigos, pasos y preguntas frecuentes. Agende su plática previa por WhatsApp.",
       "lead": "Otorgue su testamento ante notario para dejar claro a quién le tocarán sus bienes y evitarle a su familia trámites largos y conflictos más adelante.",
@@ -185,15 +237,33 @@
         "La notaría da aviso del testamento al registro oficial, para que pueda localizarse cuando se necesite."
       ],
       "preguntas": [
-        { "p": "¿Puedo cambiar mi testamento después de haberlo otorgado?", "r": "Sí. El testamento es revocable y puede modificarse cuantas veces lo desee el testador. Vale el último que haya otorgado." },
-        { "p": "¿Puedo incluir a personas que no son de mi familia?", "r": "Sí. Puede designar como herederos o legatarios a cualquier persona, empresa o asociación que usted elija." },
-        { "p": "¿Qué diferencia hay entre un heredero y un legatario?", "r": "El heredero recibe la herencia en su conjunto, sin necesidad de detallar cada bien; puede ser una sola persona o varias, en las partes que usted establezca. El legatario recibe un bien específico que usted señala en particular y que no forma parte de lo que se reparte entre los herederos." },
-        { "p": "¿Por qué se necesitan tres testigos y quiénes pueden serlo?", "r": "Los testigos acompañan la lectura y la firma del testamento. Deben ser mayores de edad y no ser familiares suyos ni de sus herederos. Le sugerimos invitar a amigos o conocidos de confianza y pedirles que traigan su identificación." },
-        { "p": "¿Qué es un tutor y qué es un curador?", "r": "El tutor es la persona que usted designa para cuidar a sus hijos menores de edad y sus bienes si faltan ambos padres. El curador es quien supervisa la actuación del tutor para proteger los intereses de los menores." }
+        {
+          "p": "¿Puedo cambiar mi testamento después de haberlo otorgado?",
+          "r": "Sí. El testamento es revocable y puede modificarse cuantas veces lo desee el testador. Vale el último que haya otorgado."
+        },
+        {
+          "p": "¿Puedo incluir a personas que no son de mi familia?",
+          "r": "Sí. Puede designar como herederos o legatarios a cualquier persona, empresa o asociación que usted elija."
+        },
+        {
+          "p": "¿Qué diferencia hay entre un heredero y un legatario?",
+          "r": "El heredero recibe la herencia en su conjunto, sin necesidad de detallar cada bien; puede ser una sola persona o varias, en las partes que usted establezca. El legatario recibe un bien específico que usted señala en particular y que no forma parte de lo que se reparte entre los herederos."
+        },
+        {
+          "p": "¿Por qué se necesitan tres testigos y quiénes pueden serlo?",
+          "r": "Los testigos acompañan la lectura y la firma del testamento. Deben ser mayores de edad y no ser familiares suyos ni de sus herederos. Le sugerimos invitar a amigos o conocidos de confianza y pedirles que traigan su identificación."
+        },
+        {
+          "p": "¿Qué es un tutor y qué es un curador?",
+          "r": "El tutor es la persona que usted designa para cuidar a sus hijos menores de edad y sus bienes si faltan ambos padres. El curador es quien supervisa la actuación del tutor para proteger los intereses de los menores."
+        }
       ],
-      "relacionados": ["donacion-de-inmuebles", "adjudicacion-por-herencia", "poder-notarial"]
+      "relacionados": [
+        "donacion-de-inmuebles",
+        "adjudicacion-por-herencia",
+        "poder-notarial"
+      ]
     },
-
     {
       "slug": "poder-notarial",
       "frase": "el poder notarial",
@@ -229,15 +299,33 @@
         "Le entregamos el testimonio del poder para que su apoderado lo presente donde lo necesite."
       ],
       "preguntas": [
-        { "p": "¿Qué diferencia hay entre un poder notarial y una carta poder?", "r": "La carta poder es un documento privado que solo sirve para gestiones sencillas, como recoger un documento a nombre de otra persona. El poder notarial se otorga ante notario y es obligatorio para actos que requieren escritura pública, como vender un inmueble o constituir una sociedad." },
-        { "p": "¿Cuál es la diferencia entre un poder general y uno especial?", "r": "El poder general otorga facultades amplias para todo tipo de actos de administración, de dominio o de pleitos y cobranzas, sin especificar para qué se va a usar. El poder especial se limita a un acto o asunto específico." },
-        { "p": "¿Se puede cancelar un poder notarial?", "r": "Sí. Quien otorgó el poder puede revocarlo en cualquier momento mediante una nueva escritura en la notaría." },
-        { "p": "¿La persona que recibe el poder tiene que ir a la notaría?", "r": "No. Basta con que acuda quien otorga el poder, con su identificación vigente. De la persona que lo recibe solo necesitamos su nombre completo, CURP y RFC." },
-        { "p": "¿Cuánto tarda un poder notarial?", "r": "Por lo general puede resolverse el mismo día, sobre todo si nos envía los datos antes de su cita." }
+        {
+          "p": "¿Qué diferencia hay entre un poder notarial y una carta poder?",
+          "r": "La carta poder es un documento privado que solo sirve para gestiones sencillas, como recoger un documento a nombre de otra persona. El poder notarial se otorga ante notario y es obligatorio para actos que requieren escritura pública, como vender un inmueble o constituir una sociedad."
+        },
+        {
+          "p": "¿Cuál es la diferencia entre un poder general y uno especial?",
+          "r": "El poder general otorga facultades amplias para todo tipo de actos de administración, de dominio o de pleitos y cobranzas, sin especificar para qué se va a usar. El poder especial se limita a un acto o asunto específico."
+        },
+        {
+          "p": "¿Se puede cancelar un poder notarial?",
+          "r": "Sí. Quien otorgó el poder puede revocarlo en cualquier momento mediante una nueva escritura en la notaría."
+        },
+        {
+          "p": "¿La persona que recibe el poder tiene que ir a la notaría?",
+          "r": "No. Basta con que acuda quien otorga el poder, con su identificación vigente. De la persona que lo recibe solo necesitamos su nombre completo, CURP y RFC."
+        },
+        {
+          "p": "¿Cuánto tarda un poder notarial?",
+          "r": "Por lo general puede resolverse el mismo día, sobre todo si nos envía los datos antes de su cita."
+        }
       ],
-      "relacionados": ["compraventa-casa-terreno", "carta-permiso-menores", "testamento"]
+      "relacionados": [
+        "compraventa-de-inmuebles",
+        "carta-permiso-menores",
+        "testamento"
+      ]
     },
-
     {
       "slug": "carta-permiso-menores",
       "frase": "la carta permiso para menores",
@@ -271,15 +359,33 @@
         "Le entregamos el permiso firmado y sellado para que lo presente donde se lo pidan."
       ],
       "preguntas": [
-        { "p": "¿Tienen que acudir los dos padres?", "r": "Lo ideal es que acudan ambos con su identificación. Si solo uno puede, o si uno de los padres falleció o la custodia está definida por un juez, díganos su caso antes de la cita para indicarle qué documento adicional se necesita." },
-        { "p": "¿Por qué el acta de nacimiento debe tener menos de 6 meses?", "r": "Es un requisito para acreditar con un documento reciente los datos del menor y su relación con los padres. Puede obtener una copia certificada actualizada en el portal del gobierno (gob.mx/ActaNacimiento) o en el Registro Civil." },
-        { "p": "¿Sirve para tramitar pasaporte o visa?", "r": "Sí. El permiso puede hacerse para un viaje o para el trámite de pasaporte o visa. Díganos para qué lo necesita, para redactarlo con los datos correctos." },
-        { "p": "¿Hay distintos tipos de carta permiso?", "r": "Sí. Puede hacerse de forma sencilla o en escritura pública, según lo que pida la autoridad, la aerolínea o el país de destino. Díganos para qué la necesita y le recomendamos la adecuada." },
-        { "p": "¿Con cuánta anticipación debo tramitarla?", "r": "Le recomendamos hacerlo unos días antes del viaje, cuando ya tenga definidos el vuelo o el vehículo y la persona que acompañará al menor, porque el permiso incluye esos datos." }
+        {
+          "p": "¿Tienen que acudir los dos padres?",
+          "r": "Lo ideal es que acudan ambos con su identificación. Si solo uno puede, o si uno de los padres falleció o la custodia está definida por un juez, díganos su caso antes de la cita para indicarle qué documento adicional se necesita."
+        },
+        {
+          "p": "¿Por qué el acta de nacimiento debe tener menos de 6 meses?",
+          "r": "Es un requisito para acreditar con un documento reciente los datos del menor y su relación con los padres. Puede obtener una copia certificada actualizada en el portal del gobierno (gob.mx/ActaNacimiento) o en el Registro Civil."
+        },
+        {
+          "p": "¿Sirve para tramitar pasaporte o visa?",
+          "r": "Sí. El permiso puede hacerse para un viaje o para el trámite de pasaporte o visa. Díganos para qué lo necesita, para redactarlo con los datos correctos."
+        },
+        {
+          "p": "¿Hay distintos tipos de carta permiso?",
+          "r": "Sí. Puede hacerse de forma sencilla o en escritura pública, según lo que pida la autoridad, la aerolínea o el país de destino. Díganos para qué la necesita y le recomendamos la adecuada."
+        },
+        {
+          "p": "¿Con cuánta anticipación debo tramitarla?",
+          "r": "Le recomendamos hacerlo unos días antes del viaje, cuando ya tenga definidos el vuelo o el vehículo y la persona que acompañará al menor, porque el permiso incluye esos datos."
+        }
       ],
-      "relacionados": ["poder-notarial", "dependencia-economica", "constancia-union-libre"]
+      "relacionados": [
+        "poder-notarial",
+        "dependencia-economica",
+        "constancia-union-libre"
+      ]
     },
-
     {
       "slug": "constancia-union-libre",
       "frase": "la constancia de unión libre",
@@ -315,22 +421,40 @@
         "Le entregamos la constancia firmada y sellada."
       ],
       "preguntas": [
-        { "p": "¿Qué es la constancia de inexistencia de matrimonio y dónde se pide?", "r": "Es un documento del Registro Civil que certifica que una persona no tiene un matrimonio registrado. Se pide una para cada integrante de la pareja y debe presentarse en original." },
-        { "p": "¿Quiénes pueden ser testigos?", "r": "Dos personas mayores de edad que no sean sus familiares, que los conozcan y puedan declarar desde cuándo viven juntos. Deben traer su identificación oficial." },
-        { "p": "¿Tenemos que acudir los dos?", "r": "Sí. Acuden los dos integrantes de la pareja y los dos testigos, cada uno con su identificación." },
-        { "p": "¿Para qué sirve esta constancia?", "r": "Para acreditar ante instituciones de salud, seguros, pensiones u otras que viven en unión libre desde cierta fecha. Cada institución tiene sus propios requisitos; le recomendamos confirmar con ella qué documento le piden." },
-        { "p": "¿Es lo mismo que casarse?", "r": "No. La constancia solo prueba un hecho: que viven en unión libre desde cierta fecha. No crea un matrimonio ni cambia su estado civil." }
+        {
+          "p": "¿Qué es la constancia de inexistencia de matrimonio y dónde se pide?",
+          "r": "Es un documento del Registro Civil que certifica que una persona no tiene un matrimonio registrado. Se pide una para cada integrante de la pareja y debe presentarse en original."
+        },
+        {
+          "p": "¿Quiénes pueden ser testigos?",
+          "r": "Dos personas mayores de edad que no sean sus familiares, que los conozcan y puedan declarar desde cuándo viven juntos. Deben traer su identificación oficial."
+        },
+        {
+          "p": "¿Tenemos que acudir los dos?",
+          "r": "Sí. Acuden los dos integrantes de la pareja y los dos testigos, cada uno con su identificación."
+        },
+        {
+          "p": "¿Para qué sirve esta constancia?",
+          "r": "Para acreditar ante instituciones de salud, seguros, pensiones u otras que viven en unión libre desde cierta fecha. Cada institución tiene sus propios requisitos; le recomendamos confirmar con ella qué documento le piden."
+        },
+        {
+          "p": "¿Es lo mismo que casarse?",
+          "r": "No. La constancia solo prueba un hecho: que viven en unión libre desde cierta fecha. No crea un matrimonio ni cambia su estado civil."
+        }
       ],
-      "relacionados": ["dependencia-economica", "testamento", "carta-permiso-menores"]
+      "relacionados": [
+        "dependencia-economica",
+        "testamento",
+        "carta-permiso-menores"
+      ]
     },
-
     {
       "slug": "dependencia-economica",
       "frase": "la constancia de dependencia económica",
       "nombre": "Constancia de dependencia económica",
       "nombre_corto": "Dependencia económica",
       "icono": "apoyo",
-      "corto": "Acredite que un familiar depende económicamente de usted, para los trámites en que se lo pidan.",
+      "corto": "Acredite que un familiar depende económicamente de usted, para los trámites en que así lo requieran.",
       "titulo_seo": "Constancia de dependencia económica | Nuevo Casas Grandes",
       "descripcion_seo": "Carta de dependencia o sostenimiento económico ante notario en Nuevo Casas Grandes: requisitos, datos que se necesitan, pasos y preguntas frecuentes.",
       "lead": "Hacemos constar ante notario que usted sostiene económicamente a un familiar, para los trámites en que se lo pidan.",
@@ -358,61 +482,158 @@
         "Le entregamos la constancia firmada y sellada."
       ],
       "preguntas": [
-        { "p": "¿Es lo mismo que la carta de sostenimiento económico?", "r": "Sí. Son nombres distintos del mismo documento: una declaración ante notario de que una persona depende económicamente de usted." },
-        { "p": "¿Tiene que acudir la persona que depende de mí?", "r": "No es necesario. Basta con que usted acuda con su identificación y nos dé el nombre completo de la persona y su parentesco." },
-        { "p": "¿Para qué trámites sirve?", "r": "Se pide, por ejemplo, para incluir a un familiar como beneficiario en un seguro o en un servicio médico, o para acreditar quién sostiene a una persona. Cada institución tiene sus propios requisitos; le recomendamos confirmar con ella qué documento le piden." },
-        { "p": "¿Necesito testigos?", "r": "Por lo general no, porque es una declaración suya. Si la institución que se la pide exige testigos, díganos para prepararla así." },
-        { "p": "¿Cuánto tarda?", "r": "Normalmente puede firmarse el mismo día de su cita, si nos envía sus datos con anticipación." }
+        {
+          "p": "¿Es lo mismo que la carta de sostenimiento económico?",
+          "r": "Sí. Son nombres distintos del mismo documento: una declaración ante notario de que una persona depende económicamente de usted."
+        },
+        {
+          "p": "¿Tiene que acudir la persona que depende de mí?",
+          "r": "No es necesario. Basta con que usted acuda con su identificación y nos dé el nombre completo de la persona y su parentesco."
+        },
+        {
+          "p": "¿Para qué trámites sirve?",
+          "r": "Se pide, por ejemplo, para incluir a un familiar como beneficiario en un seguro o en un servicio médico, o para acreditar quién sostiene a una persona. Cada institución tiene sus propios requisitos; le recomendamos confirmar con ella qué documento le piden."
+        },
+        {
+          "p": "¿Necesito testigos?",
+          "r": "Por lo general no, porque es una declaración suya. Si la institución que se la pide exige testigos, díganos para prepararla así."
+        },
+        {
+          "p": "¿Cuánto tarda?",
+          "r": "Normalmente puede firmarse el mismo día de su cita, si nos envía sus datos con anticipación."
+        }
       ],
-      "relacionados": ["constancia-union-libre", "carta-permiso-menores", "poder-notarial"]
+      "relacionados": [
+        "constancia-union-libre",
+        "carta-permiso-menores",
+        "poder-notarial"
+      ]
     }
   ],
-
   "otros": [
     {
       "grupo": "Inmuebles",
       "icono": "casa",
       "items": [
-        { "nombre": "Créditos hipotecarios", "texto": "Escrituración de compraventas con crédito Infonavit, Fovissste o bancario." },
-        { "nombre": "Cancelación de hipoteca", "texto": "Escritura para liberar su inmueble de una hipoteca o gravamen ya pagado." },
-        { "nombre": "Aclaración o rectificación de escrituras", "texto": "Corrección de datos, medidas o nombres en una escritura anterior." }
+        {
+          "nombre": "Compraventas",
+          "texto": "Escrituración de la compra y venta de casas, locales y terrenos.",
+          "slug": "compraventa-de-inmuebles"
+        },
+        {
+          "nombre": "Donaciones",
+          "texto": "Transmisión gratuita de un inmueble a la persona que usted decida.",
+          "slug": "donacion-de-inmuebles"
+        },
+        {
+          "nombre": "Adjudicación judicial",
+          "texto": "Escrituración de un inmueble adjudicado por resolución de un juez."
+        },
+        {
+          "nombre": "Dación en pago",
+          "texto": "Entrega de un inmueble para liquidar una deuda, con el acuerdo de quien la cobra."
+        },
+        {
+          "nombre": "Cesión de derechos",
+          "texto": "Transmisión a otra persona de los derechos que usted tiene sobre un inmueble o una herencia."
+        },
+        {
+          "nombre": "Subdivisión de inmuebles",
+          "texto": "Escritura para dividir un inmueble en dos o más partes, con la autorización del municipio."
+        },
+        {
+          "nombre": "Fusión de inmuebles",
+          "texto": "Escritura para unir dos o más inmuebles colindantes en uno solo, con la autorización del municipio."
+        },
+        {
+          "nombre": "Permuta de inmuebles",
+          "texto": "Intercambio de un inmueble por otro bien entre dos personas."
+        }
       ]
     },
     {
       "grupo": "Familia y herencias",
       "icono": "herencia",
       "items": [
-        { "nombre": "Sucesión con o sin testamento", "texto": "Tramitación de la herencia ante notario cuando los herederos están de acuerdo." },
-        { "nombre": "Repudio de herencia", "texto": "Renuncia formal de un heredero a la parte que le corresponde." }
+        {
+          "nombre": "Revocación de testamento",
+          "texto": "Escritura para dejar sin efecto un testamento que usted otorgó."
+        },
+        {
+          "nombre": "Asesoría o planeación patrimonial",
+          "texto": "Orientación para decidir cómo ordenar y transmitir su patrimonio: testamento, donación u otras opciones."
+        },
+        {
+          "nombre": "Designación de albacea testamentario",
+          "texto": "Nombramiento de la persona que se encargará de cumplir lo dispuesto en su testamento."
+        },
+        {
+          "nombre": "Sucesión testamentaria",
+          "texto": "Trámite de la herencia ante notario cuando hay testamento y los herederos están de acuerdo."
+        },
+        {
+          "nombre": "Sucesión intestamentaria",
+          "texto": "Trámite de la herencia ante notario cuando no hay testamento y los herederos están de acuerdo."
+        }
       ]
     },
     {
       "grupo": "Poderes",
       "icono": "poder",
       "items": [
-        { "nombre": "Revocación de poder", "texto": "Escritura para dejar sin efecto un poder que usted otorgó." }
+        {
+          "nombre": "Otorgamiento de poder",
+          "texto": "Autorice a una persona de su confianza para realizar actos jurídicos en su representación.",
+          "slug": "poder-notarial"
+        },
+        {
+          "nombre": "Revocación de poder",
+          "texto": "Escritura para dejar sin efecto un poder que usted otorgó."
+        }
       ]
     },
     {
       "grupo": "Constancias y certificaciones",
       "icono": "sello",
       "items": [
-        { "nombre": "Testimonial de posesión de vehículo", "texto": "Constancia de que usted posee un vehículo, con dos testigos que no sean familiares." },
-        { "nombre": "Testimonial de identidad", "texto": "Constancia de su identidad con acta de nacimiento y dos testigos que no sean familiares." },
-        { "nombre": "Fe de hechos", "texto": "El notario hace constar hechos que presencia, como el estado de un inmueble o una entrega." },
-        { "nombre": "Cotejo y certificación de copias", "texto": "Certificación de que una copia coincide con el documento original." },
-        { "nombre": "Ratificación de firmas", "texto": "Reconocimiento ante notario de las firmas de un documento privado." },
-        { "nombre": "Copias certificadas de escrituras", "texto": "Copia con la misma validez que el original, de escrituras otorgadas en la notaría." },
-        { "nombre": "Protocolización de documentos y convenios", "texto": "Elevar a escritura pública documentos y convenios para darles validez ante terceros." }
+        {
+          "nombre": "Testimonial de posesión de vehículo",
+          "texto": "Constancia de que usted posee un vehículo, con dos testigos que no sean familiares."
+        },
+        {
+          "nombre": "Testimonial de identidad",
+          "texto": "Constancia de su identidad con acta de nacimiento y dos testigos que no sean familiares."
+        },
+        {
+          "nombre": "Fe de hechos",
+          "texto": "El notario hace constar hechos que presencia, como el estado de un inmueble o una entrega."
+        },
+        {
+          "nombre": "Cotejo y certificación de copias",
+          "texto": "Certificación de que una copia coincide con el documento original."
+        },
+        {
+          "nombre": "Ratificación de firmas",
+          "texto": "Reconocimiento ante notario de las firmas de un documento privado."
+        }
       ]
     },
     {
       "grupo": "Empresas",
       "icono": "empresa",
       "items": [
-        { "nombre": "Constitución de sociedades", "texto": "Acta constitutiva de su empresa: nombre, objeto, capital, socios y administración." },
-        { "nombre": "Actas de asamblea", "texto": "Protocolización de asambleas de socios o accionistas, aumentos de capital y cambios en la empresa." },
-        { "nombre": "Poderes para empresas", "texto": "Nombramiento de representantes y apoderados de la empresa." }
+        {
+          "nombre": "Constitución de sociedades",
+          "texto": "Acta constitutiva de su empresa: nombre, objeto, capital, socios y administración."
+        },
+        {
+          "nombre": "Actas de asamblea",
+          "texto": "Protocolización de asambleas de socios o accionistas, aumentos de capital y cambios en la empresa."
+        },
+        {
+          "nombre": "Poderes para empresas",
+          "texto": "Nombramiento de representantes y apoderados de la empresa."
+        }
       ]
     }
   ]

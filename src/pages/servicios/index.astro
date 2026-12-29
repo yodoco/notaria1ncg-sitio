@@ -18,7 +18,7 @@ const schema = [{
     '@type': 'ItemList',
     itemListElement: [
       ...principales.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.nombre, url: abs(rutaServicio(s.slug)) })),
-      ...SV.otros.flatMap((g) => g.items).map((it, i) => ({ '@type': 'ListItem', position: principales.length + i + 1, name: it.nombre })),
+      ...SV.otros.flatMap((g) => g.items).filter((it) => !it.slug).map((it, i) => ({ '@type': 'ListItem', position: principales.length + i + 1, name: it.nombre })),
     ],
   },
 }];
@@ -47,7 +47,7 @@ const schema = [{
     <div class="cab">
       <p class="eye">Más servicios</p>
       <h2 id="t-otros">Otros trámites que atendemos</h2>
-      <p class="intro">Pregúntenos por WhatsApp: le decimos qué documentos necesita y le damos una cotización de su caso.</p>
+      <p class="intro">Pregúntenos por WhatsApp: le decimos qué documentos necesita y le podemos brindar una cotización de su caso.</p>
     </div>
     <div class="grupos">
       {SV.otros.map((g) => (
@@ -57,14 +57,16 @@ const schema = [{
             {g.items.map((it) => (
               <li>
                 <div><b>{it.nombre}</b><span>{it.texto}</span></div>
-                <a href={waConsulta(it.nombre)} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="catalogo" data-servicio={it.nombre} aria-label={`Preguntar por WhatsApp sobre ${it.nombre.toLowerCase()}`}>Preguntar →</a>
+                {it.slug
+                  ? <a href={rutaServicio(it.slug)} aria-label={`Ver requisitos de ${it.nombre.toLowerCase()}`}>Ver requisitos →</a>
+                  : <a href={waConsulta(it.nombre)} target="_blank" rel="noopener" data-evento="whatsapp_click" data-ubicacion="catalogo" data-servicio={it.nombre} aria-label={`Preguntar por WhatsApp sobre ${it.nombre.toLowerCase()}`}>Preguntar →</a>}
               </li>
             ))}
           </ul>
         </div>
       ))}
     </div>
-    <p class="nota">{SV.nota_requisitos} Los costos dependen de cada trámite: le damos una cotización por WhatsApp.</p>
+    <p class="nota">{SV.nota_requisitos} Los costos dependen de cada trámite: le podemos brindar una cotización por WhatsApp.</p>
   </div></section>
 
 </Base>

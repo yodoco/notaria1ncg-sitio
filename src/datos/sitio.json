@@ -113,9 +113,9 @@
   },
   "inicio": {
     "hero": {
-      "h1": "Notaría Pública No. 1 en Nuevo Casas Grandes",
-      "lema": "Su patrimonio, en orden.",
-      "texto": "Lic. Adrián Javier Contreras Sánchez, Notario Público No. 1. Antes de su cita le decimos qué documentos necesita, para que su trámite salga a la primera.",
+      "h1": "Lic. Adrián Javier Contreras Sánchez, Notario Público No. 1, Nuevo Casas Grandes",
+      "lema": "Su tranquilidad, nuestro compromiso.",
+      "texto": "Brindamos asesoría personalizada, con profesionalismo, transparencia y compromiso, acompañándole en cada etapa de su trámite para proteger su patrimonio y dar seguridad jurídica a sus decisiones.",
       "foto": {
         "src": "/fotos/fachada.webp",
         "ancho": 1366,
@@ -124,10 +124,10 @@
       }
     },
     "notaria": {
-      "eyebrow": "La notaría",
+      "eyebrow": "",
       "titulo": "Certeza jurídica para las familias y los negocios de la región",
       "parrafos": [
-        "La Notaría Pública No. 1 del Distrito Judicial Galeana tiene su oficina en Nuevo Casas Grandes y atiende a personas, familias y empresas de Nuevo Casas Grandes, Casas Grandes, Janos y la región. Aquí se escrituran compraventas y donaciones de casas y terrenos, se adjudican herencias, se otorgan testamentos y poderes, y se hacen constar hechos y declaraciones que usted necesita acreditar ante otras autoridades o instituciones.",
+        "La Notaría Pública No. 1 del Distrito Judicial Galeana tiene su oficina en Nuevo Casas Grandes y atiende a personas, familias y empresas. Aquí se escrituran compraventas y donaciones de casas y terrenos, se adjudican herencias, se otorgan testamentos y poderes, y se hacen constar hechos y declaraciones que usted necesita acreditar ante otras autoridades o instituciones.",
         "Nuestra forma de trabajar es sencilla: antes de su cita le decimos qué documentos necesita y revisamos que estén completos, para que el día de la firma no haya sorpresas. Si algún papel hay que pedirlo a otra oficina, como catastro, Desarrollo Urbano, la JMAS o el Registro Civil, se lo explicamos con tiempo y le decimos qué pedir exactamente.",
         "Antes de firmar le leemos y explicamos el documento con calma, para que sepa qué está firmando y qué efectos tiene. Cuando el trámite lo requiere, nosotros mismos lo inscribimos en el Registro Público de la Propiedad y le avisamos cuando su escritura está lista para recogerse."
       ],
@@ -149,7 +149,7 @@
           "texto": "Le enviamos la lista para su caso. Si tiene dudas sobre algún documento, le orientamos sobre dónde pedirlo."
         },
         {
-          "titulo": "Firme en su cita",
+          "titulo": "En su cita",
           "texto": "Revisamos el expediente, le explicamos el documento antes de firmar y, cuando corresponde, lo inscribimos en el Registro Público."
         }
       ]
@@ -164,7 +164,7 @@
       "razones": [
         {
           "titulo": "Previene conflictos",
-          "texto": "Un testamento o una escritura bien hechos evitan pleitos entre familias y vecinos, y juicios largos y costosos."
+          "texto": "Un testamento o una escritura debidamente formalizados brindan seguridad y ayudan a prevenir futuros conflictos familiares y patrimoniales."
         },
         {
           "titulo": "Es imparcial",
@@ -193,7 +193,7 @@
       "puntos": [
         {
           "titulo": "Identificación vigente",
-          "texto": "Credencial para votar o pasaporte mexicano, sin vencer, de cada persona que va a firmar."
+          "texto": "Credencial para votar o pasaporte mexicano vigente de cada persona que va a firmar."
         },
         {
           "titulo": "Nombres iguales en todo",
@@ -240,7 +240,7 @@
         },
         {
           "t": "Testimonio",
-          "d": "Copia certificada de la escritura que se le entrega a usted. Es el documento que guarda y presenta cuando se lo piden."
+          "d": "Documento público expedido por el notario, que reproduce total o parcialmente una escritura o acta notarial y sus anexos correspondientes, con plena validez jurídica."
         },
         {
           "t": "Registro Público de la Propiedad",
@@ -276,7 +276,7 @@
       "lista": [
         {
           "p": "¿Cuánto cuesta un trámite?",
-          "r": "Depende del trámite. En Chihuahua los honorarios de los notarios se rigen por un arancel oficial y, en el caso de inmuebles, también influyen el valor de la operación y los impuestos que correspondan. Escríbanos por WhatsApp con los datos de su caso y le enviamos una cotización sin compromiso."
+          "r": "Depende del trámite. En Chihuahua los honorarios de los notarios se rigen por un arancel oficial y, en el caso de inmuebles, también influyen el valor de la operación y los impuestos que correspondan. Para cotizar una compraventa, una donación o una adjudicación necesitamos el avalúo, el plano y la escritura anterior. Escríbanos por WhatsApp con los datos de su caso y le enviamos una cotización sin compromiso."
         },
         {
           "p": "¿Qué formas de pago aceptan?",
@@ -314,7 +314,7 @@
     },
     "cierre": {
       "titulo": "¿Listo para empezar su trámite?",
-      "texto": "Escríbanos por WhatsApp. Le decimos qué documentos necesita y le damos una cotización de su caso."
+      "texto": "Escríbanos por WhatsApp. Le decimos qué documentos necesita y le podemos brindar una cotización de su caso."
     }
   },
   "contacto": {

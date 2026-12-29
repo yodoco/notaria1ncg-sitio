@@ -14,29 +14,33 @@
 - Mapa: https://maps.app.goo.gl/pp5rDaWgiGHq8TeD7
 
 ## Trámites principales (requisitos, pasos y preguntas frecuentes)
-- [Compraventa de casa o terreno](https://notaria1ncg.com/servicios/compraventa-casa-terreno/): Escrituración de casas, locales y terrenos para que la propiedad quede a nombre de quien compra, con plena validez legal.
-- [Donación de casa o terreno](https://notaria1ncg.com/servicios/donacion-de-inmuebles/): Transmita en vida una casa o un terreno a sus hijos, a su cónyuge o a la persona que usted decida.
-- [Adjudicación por herencia](https://notaria1ncg.com/servicios/adjudicacion-por-herencia/): Ponga a nombre del heredero el inmueble de una herencia, ya sea que la sucesión se haya tramitado ante juez o ante notario.
-- [Testamento](https://notaria1ncg.com/servicios/testamento/): Decida a quién le tocarán sus bienes y, si tiene hijos menores, quién los cuidaría. Puede cambiarlo cuando quiera.
+- [Compraventa de inmuebles](https://notaria1ncg.com/servicios/compraventa-de-inmuebles/): Escrituración de casas, locales y terrenos para que la propiedad quede a nombre de quien compra, con plena validez legal.
+- [Donación de inmuebles](https://notaria1ncg.com/servicios/donacion-de-inmuebles/): Transmita gratuitamente una casa o un terreno a sus hijos, a su cónyuge o a la persona que usted decida.
+- [Adjudicación por herencia](https://notaria1ncg.com/servicios/adjudicacion-por-herencia/): Formalice a favor del heredero el inmueble de una herencia, ya sea que la sucesión se haya tramitado ante juez o ante notario.
+- [Testamento](https://notaria1ncg.com/servicios/testamento/): Determine quiénes heredarán sus bienes y, en caso de tener hijos menores, designe, cuando proceda, un tutor testamentario. Podrá modificarlo o revocarlo en cualquier momento.
 - [Poder notarial](https://notaria1ncg.com/servicios/poder-notarial/): Autorice a una persona de su confianza para actuar en su nombre en un trámite específico o en sus asuntos en general.
 - [Carta permiso para menores](https://notaria1ncg.com/servicios/carta-permiso-menores/): Permiso de los padres para que un menor viaje, o para tramitar su pasaporte o visa.
 - [Constancia de unión libre (concubinato)](https://notaria1ncg.com/servicios/constancia-union-libre/): Acredite ante instituciones de salud, seguros o pensiones que vive en unión libre con su pareja.
-- [Constancia de dependencia económica](https://notaria1ncg.com/servicios/dependencia-economica/): Acredite que un familiar depende económicamente de usted, para los trámites en que se lo pidan.
+- [Constancia de dependencia económica](https://notaria1ncg.com/servicios/dependencia-economica/): Acredite que un familiar depende económicamente de usted, para los trámites en que así lo requieran.
 
 ## Otros servicios
-- Créditos hipotecarios (Inmuebles): Escrituración de compraventas con crédito Infonavit, Fovissste o bancario.
-- Cancelación de hipoteca (Inmuebles): Escritura para liberar su inmueble de una hipoteca o gravamen ya pagado.
-- Aclaración o rectificación de escrituras (Inmuebles): Corrección de datos, medidas o nombres en una escritura anterior.
-- Sucesión con o sin testamento (Familia y herencias): Tramitación de la herencia ante notario cuando los herederos están de acuerdo.
-- Repudio de herencia (Familia y herencias): Renuncia formal de un heredero a la parte que le corresponde.
+- Adjudicación judicial (Inmuebles): Escrituración de un inmueble adjudicado por resolución de un juez.
+- Dación en pago (Inmuebles): Entrega de un inmueble para liquidar una deuda, con el acuerdo de quien la cobra.
+- Cesión de derechos (Inmuebles): Transmisión a otra persona de los derechos que usted tiene sobre un inmueble o una herencia.
+- Subdivisión de inmuebles (Inmuebles): Escritura para dividir un inmueble en dos o más partes, con la autorización del municipio.
+- Fusión de inmuebles (Inmuebles): Escritura para unir dos o más inmuebles colindantes en uno solo, con la autorización del municipio.
+- Permuta de inmuebles (Inmuebles): Intercambio de un inmueble por otro bien entre dos personas.
+- Revocación de testamento (Familia y herencias): Escritura para dejar sin efecto un testamento que usted otorgó.
+- Asesoría o planeación patrimonial (Familia y herencias): Orientación para decidir cómo ordenar y transmitir su patrimonio: testamento, donación u otras opciones.
+- Designación de albacea testamentario (Familia y herencias): Nombramiento de la persona que se encargará de cumplir lo dispuesto en su testamento.
+- Sucesión testamentaria (Familia y herencias): Trámite de la herencia ante notario cuando hay testamento y los herederos están de acuerdo.
+- Sucesión intestamentaria (Familia y herencias): Trámite de la herencia ante notario cuando no hay testamento y los herederos están de acuerdo.
 - Revocación de poder (Poderes): Escritura para dejar sin efecto un poder que usted otorgó.
 - Testimonial de posesión de vehículo (Constancias y certificaciones): Constancia de que usted posee un vehículo, con dos testigos que no sean familiares.
 - Testimonial de identidad (Constancias y certificaciones): Constancia de su identidad con acta de nacimiento y dos testigos que no sean familiares.
 - Fe de hechos (Constancias y certificaciones): El notario hace constar hechos que presencia, como el estado de un inmueble o una entrega.
 - Cotejo y certificación de copias (Constancias y certificaciones): Certificación de que una copia coincide con el documento original.
 - Ratificación de firmas (Constancias y certificaciones): Reconocimiento ante notario de las firmas de un documento privado.
-- Copias certificadas de escrituras (Constancias y certificaciones): Copia con la misma validez que el original, de escrituras otorgadas en la notaría.
-- Protocolización de documentos y convenios (Constancias y certificaciones): Elevar a escritura pública documentos y convenios para darles validez ante terceros.
 - Constitución de sociedades (Empresas): Acta constitutiva de su empresa: nombre, objeto, capital, socios y administración.
 - Actas de asamblea (Empresas): Protocolización de asambleas de socios o accionistas, aumentos de capital y cambios en la empresa.
 - Poderes para empresas (Empresas): Nombramiento de representantes y apoderados de la empresa.

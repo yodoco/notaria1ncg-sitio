@@ -22,7 +22,7 @@ const t = [
   ...SV.principales.map((s) => `- [${s.nombre}](${U}/servicios/${s.slug}/): ${s.corto}`),
   '',
   '## Otros servicios',
-  ...SV.otros.flatMap((g) => g.items.map((i) => `- ${i.nombre} (${g.grupo}): ${i.texto}`)),
+  ...SV.otros.flatMap((g) => g.items.filter((i) => !i.slug).map((i) => `- ${i.nombre} (${g.grupo}): ${i.texto}`)),
   '',
   '## Páginas',
   `- [Inicio](${U}/): la notaría, qué hace un notario, cómo prepararse para la cita, ubicación y preguntas generales`,
