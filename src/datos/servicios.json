@@ -39,7 +39,7 @@
         "Díganos qué trámite necesita y envíenos el avalúo, el plano y la escritura anterior: con eso preparamos su cotización, que incluye impuestos y honorarios.",
         "Le enviamos la cotización y, si está de acuerdo, reunimos todos los documentos.",
         "Agendamos la cita para la firma.",
-        "Firma de la escritura en la notaría, con identificación vigente de quien vende y de quien compra.",
+        "Firma de la escritura en la notaría, con identificación vigente de quien vende y de quien compra. El pago se liquida el día de la firma.",
         "Inscribimos la escritura en el Registro Público de la Propiedad y le avisamos cuando está lista."
       ],
       "preguntas": [
@@ -105,7 +105,7 @@
         "Díganos qué trámite necesita y envíenos el avalúo, el plano y la escritura anterior: con eso preparamos su cotización, que incluye impuestos y honorarios.",
         "Le enviamos la cotización y, si está de acuerdo, reunimos todos los documentos, incluidas las actas que acreditan el parentesco.",
         "Agendamos la cita para la firma.",
-        "Firma de la escritura en la notaría, con quien dona y quien recibe.",
+        "Firma de la escritura en la notaría, con quien dona y quien recibe. El pago se liquida el día de la firma.",
         "Inscribimos la escritura en el Registro Público de la Propiedad y le avisamos cuando está lista."
       ],
       "preguntas": [
@@ -171,7 +171,7 @@
         "Díganos si la sucesión ya se tramitó (ante juez o notario) o si va a iniciarla, y envíenos el avalúo, el plano y la escritura anterior: con eso preparamos su cotización, que incluye impuestos y honorarios.",
         "Le enviamos la cotización y, si está de acuerdo, reunimos todos los documentos.",
         "Si la sucesión se tramita en la notaría, se firma la primera escritura: los herederos aceptan la herencia y el albacea acepta el cargo; después se hacen el inventario y el avalúo de los bienes.",
-        "Agendamos la cita y se firma la escritura de adjudicación, con el heredero y el albacea.",
+        "Agendamos la cita y se firma la escritura de adjudicación, con el heredero y el albacea. El pago se liquida el día de la firma.",
         "Inscribimos la escritura en el Registro Público de la Propiedad y le avisamos cuando está lista."
       ],
       "preguntas": [
@@ -233,7 +233,7 @@
         "Escríbanos para agendar su plática previa con el notario y recibir el formato de datos.",
         "Plática previa con el notario, sin testigos: usted explica cómo quiere repartir sus bienes.",
         "La notaría redacta su testamento conforme a lo que usted decidió.",
-        "Lectura y firma del testamento en la notaría, con usted y los tres testigos con su identificación.",
+        "Lectura y firma del testamento en la notaría, con usted y los tres testigos con su identificación. El pago se liquida el día de la firma.",
         "La notaría da aviso del testamento al registro oficial, para que pueda localizarse cuando se necesite."
       ],
       "preguntas": [
@@ -295,7 +295,7 @@
         "Escríbanos y cuéntenos para qué necesita el poder; le enviamos el formato de datos y una cotización.",
         "Le ayudamos a elegir el tipo de poder y las facultades que debe incluir.",
         "Preparamos el poder con los datos que nos envió.",
-        "Firma en la notaría: solo acude quien otorga el poder, con su identificación.",
+        "Firma en la notaría: solo acude quien otorga el poder, con su identificación. El pago se liquida el día de la firma.",
         "Le entregamos el testimonio del poder para que su apoderado lo presente donde lo necesite."
       ],
       "preguntas": [
@@ -355,7 +355,7 @@
         "Escríbanos con los datos del viaje o del trámite; le enviamos la lista de documentos y una cotización.",
         "Revisamos el acta del menor y los datos del viaje.",
         "Preparamos el permiso.",
-        "Firma en la notaría, con los padres y su identificación.",
+        "Firma en la notaría, con los padres y su identificación. El pago se liquida el día de la firma.",
         "Le entregamos el permiso firmado y sellado para que lo presente donde se lo pidan."
       ],
       "preguntas": [
@@ -417,7 +417,7 @@
         "Escríbanos; le enviamos el formato de datos y una cotización.",
         "Tramite en el Registro Civil la constancia de inexistencia de matrimonio de cada uno.",
         "Envíenos los datos de la pareja y de los testigos para preparar la constancia.",
-        "Firma en la notaría: acuden los dos integrantes de la pareja y los dos testigos, cada uno con su identificación.",
+        "Firma en la notaría: acuden los dos integrantes de la pareja y los dos testigos, cada uno con su identificación. El pago se liquida el día de la firma.",
         "Le entregamos la constancia firmada y sellada."
       ],
       "preguntas": [
@@ -478,7 +478,7 @@
         "Escríbanos; le enviamos el formato de datos y una cotización.",
         "Envíenos sus datos y los de la persona que depende de usted.",
         "Preparamos la constancia.",
-        "Firma en la notaría, con su identificación.",
+        "Firma en la notaría, con su identificación. El pago se liquida el día de la firma.",
         "Le entregamos la constancia firmada y sellada."
       ],
       "preguntas": [
